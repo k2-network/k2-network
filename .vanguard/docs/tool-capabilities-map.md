@@ -115,12 +115,58 @@ Bao gồm: mô hình ngôn ngữ lớn chạy cục bộ (trên máy mạnh) ho�
 - **Vai trò Từ chối / Khớp:** **thẩm quyền duyệt cuối**; toàn bộ 6 nhóm công cụ máy phía dưới tồn tại để bảo vệ thời gian và niềm tin của `Actor`.
 - **Ánh xạ bài toán con:** `sub-01` (làm rõ khi mơ hồ), `sub-04` (duyệt cuối), `sub-05` (quyền kiểm soát tiết lộ).
 
-## 4. Ma trận ánh xạ Bài toán con tới Nhóm công cụ ứng viên
+## 4. Các kỹ thuật mở rộng từ hệ thống RAG và Memory nguồn mở
 
-| Bài toán con | Trọng tâm chính | Nhóm công cụ ứng viên |
+Ngoài 7 nhóm công cụ nền tảng tại Mục 3, các hệ thống RAG và Agent Memory nguồn mở phổ biến trên GitHub áp dụng thêm 6 kỹ thuật chuyên sâu có thể kết hợp vào các khâu của `k2-network`:
+
+### 4.1. Vector thưa có học ngữ nghĩa (`Learned Sparse Vector`: `SPLADE`, `BGE-M3 Sparse`)
+
+- **Nguồn ứng dụng:** `naver/splade`, `FlagOpen/FlagEmbedding` (`BGE-M3`), và cơ chế Hybrid Search trong `qdrant/qdrant`, `weaviate/weaviate`.
+- **Giải cực tốt:** mã hóa câu thành tập nhỏ cặp `(token, trọng số)` đồng thời tự mở rộng sang từ đồng nghĩa và khái niệm liên quan (ví dụ `"MacBook Air M2"` mở rộng thêm `laptop`, `apple`, `mong_nhe`); gói tin gọn vài trăm byte và tra cứu bằng chỉ mục đảo nhanh gần bằng `BM25`.
+- **Điểm mù và giới hạn P2P:** phụ thuộc bộ từ vựng của mô hình mã hóa (hai `Peer` phải thống nhất chung phiên bản bộ mã hóa hoặc bộ từ vựng); không thay được bước kiểm tra `Ràng buộc cứng` số học.
+- **Vị trí phù hợp:** Khâu B (gói tin `Mạng Gossip` gọn) và đầu Khâu C (`Phễu từ chối`).
+
+### 4.2. Sinh cực đối diện giả định (`HyDE` — Hypothetical Document Embeddings)
+
+- **Nguồn ứng dụng:** công trình *Precise Zero-Shot Dense Retrieval without Relevance Labels* (Gao et al., 2022); triển khai rộng rãi trong `run-llama/llama_index` và `langchain-ai/langchain`.
+- **Giải cực tốt:** tại Khâu A, thay vì chỉ mã hóa câu gốc của `Actor`, `Agent` phát sinh một mô tả giả định về phía đối diện lý tưởng (từ `Need` sinh `Offer` kỳ vọng, từ `Offer` sinh `Need` kỳ vọng) trước khi tạo vector — giúp thu hẹp trực tiếp khoảng cách bổ sung gián tiếp (*bán A khớp mua B*).
+- **Điểm mù và giới hạn P2P:** có nguy cơ ảo giác nếu `Agent` tự bịa thêm `Ràng buộc cứng` không có trong `raw_text`; chỉ nên dùng câu giả định cho tầng lọc ứng viên (`Recall`), không dùng thay cho `raw_text` khi chấm `Lực đẩy`.
+- **Vị trí phù hợp:** Khâu A (chạy `1` lần khi tạo `Intent`).
+
+### 4.3. Hợp nhất thứ hạng (`RRF` — Reciprocal Rank Fusion)
+
+- **Nguồn ứng dụng:** Cormack et al. (2009); chuẩn hợp nhất kết quả Hybrid Search trong `elastic/elasticsearch`, `qdrant/qdrant` và `HKUDS/LightRAG`.
+- **Giải cực tốt:** gộp danh sách ứng viên từ nhiều lớp lọc rẻ có thang điểm khác nhau (như `BM25`, `SPLADE` và `Embedding` dày đặc) bằng công thức $\sum \frac{1}{k + \text{rank}_i}$ mà không cần cân chỉnh thang điểm phức tạp, chi phí gần `0 ms`.
+- **Điểm mù và giới hạn P2P:** chỉ gộp thứ hạng tương đối, không tạo ra xác suất hiệu chỉnh (`confidence`) và không tự phát hiện `Lực đẩy`.
+- **Vị trí phù hợp:** tầng giữa Khâu C (tổng hợp thành `Tập ứng viên` `K <= 20`).
+
+### 4.4. Tương tác muộn đa vector (`Late-Interaction`: `ColBERT` / `MaxSim`)
+
+- **Nguồn ứng dụng:** `stanford-futuredata/ColBERT`, `AnswerDotAI/RAGatouille`, `jina-ai/colbert`.
+- **Giải cực tốt:** giữ vector riêng cho từng token thay vì nén cả câu thành một vector duy nhất, tính `MaxSim` giữa hai câu để bảo toàn chi tiết hiếm và điều kiện phụ tốt hơn `Embedding` đơn mà nhanh hơn `Cross-Encoder`.
+- **Điểm mù và giới hạn P2P:** kích thước ma trận token lớn, không phù hợp truyền trực tiếp qua `Mạng Gossip` ở Khâu B; chỉ phù hợp chạy cục bộ trên văn bản đã mở ở Khâu C.
+- **Vị trí phù hợp:** tầng giữa hoặc tầng sâu Khâu C (chạy cục bộ tại `Peer` nhận).
+
+### 4.5. Đồ thị tri thức và truy hồi hai tầng (`Knowledge Graph`, `Dual-Level`, `Personalized PageRank`)
+
+- **Nguồn ứng dụng:** `microsoft/graphrag`, `HKUDS/LightRAG`, `OSU-NLP-Group/HippoRAG`, `mem0ai/mem0`, `topoteretes/cognee`.
+- **Giải cực tốt:** tách truy hồi thành mức thực thể cụ thể (`low-level`) và khái niệm tổng quát (`high-level`), đồng thời nối quan hệ nhiều bước (`multi-hop`, như `HippoRAG` dùng `Personalized PageRank`) để mô hình hóa sở thích, dự án và tư tưởng dài hạn của `Actor`.
+- **Điểm mù và giới hạn P2P:** đồng bộ đồ thị tri thức toàn mạng trên P2P quá nặng và lộ cấu trúc quan hệ; chỉ nên vận hành cục bộ trong `Agent` của từng `Actor`.
+- **Vị trí phù hợp:** Khâu A (làm giàu ngữ cảnh cục bộ cho `Actor`) và bộ nhớ dài hạn của `Agent`.
+
+### 4.6. Trí nhớ có hiệu lực thời gian và tự cập nhật (`Temporal Validity` và `Tiered Self-Editing Memory`)
+
+- **Nguồn ứng dụng:** `getzep/graphiti` (hệ sinh thái `Zep`) và `letta-ai/letta` (tiền thân `MemGPT`).
+- **Giải cực tốt:** gắn cửa sổ hiệu lực thời gian (`valid_from`, `valid_to`), tự phát hiện mâu thuẫn để vô hiệu hóa `Intent` cũ khi `Actor` thay đổi nhu cầu (ví dụ đã mua xong), và phân tầng trí nhớ (*Working / Recall / Archival*) giúp `Agent` tự quản lý vòng đời `Standing Matching`.
+- **Điểm mù và giới hạn P2P:** chỉ quản lý trạng thái nhất quán tại `Agent` cục bộ; việc thu hồi gói tin đã phát tán trên `Mạng Gossip` vẫn phải dựa vào `expires_at` hoặc bản tin hủy ở Khâu B.
+- **Vị trí phù hợp:** Khâu A và quản lý trạng thái `Standing Matching` tại `Agent`.
+
+## 5. Ma trận ánh xạ Bài toán con tới Nhóm công cụ ứng viên
+
+| Bài toán con | Trọng tâm chính | Nhóm công cụ và kỹ thuật ứng viên |
 |---|---|---|
-| `sub-01` (Khâu A) | Chuẩn hóa và tách cực | Nhóm 1, 3, 4, 6, 7 |
-| `sub-02` (Khâu B) | Đóng gói và tiết lộ | Nhóm 1, 2, 4 |
-| `sub-03` (Khâu C.1) | `Phễu từ chối` nhanh | Nhóm 1, 2, 3, 4, 5 |
-| `sub-04` (Khâu C.2) | Chấm `Lực hút` hai chiều | Nhóm 1, 5, 6, 7 |
+| `sub-01` (Khâu A) | Chuẩn hóa và tách cực | Nhóm 1, 3, 4, 6, 7; `HyDE`, `Knowledge Graph` cục bộ, `Temporal Validity` |
+| `sub-02` (Khâu B) | Đóng gói và tiết lộ | Nhóm 1, 2, 4; `SPLADE` (`Learned Sparse`) |
+| `sub-03` (Khâu C.1) | `Phễu từ chối` nhanh | Nhóm 1, 2, 3, 4, 5; `SPLADE`, `RRF`, `ColBERT` cục bộ |
+| `sub-04` (Khâu C.2) | Chấm `Lực hút` hai chiều | Nhóm 1, 5, 6, 7; `ColBERT` cục bộ |
 | `sub-05` (An toàn) | Bảo mật mạng mở | Nhóm 1, 3, 5, 6 (cách ly), 7 |
