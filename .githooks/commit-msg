@@ -1,0 +1,59 @@
+#!/bin/sh
+# commit-msg hook — validates the commit message format (mirrors scripts/commitlint.py).
+# Enable once per clone:  git config core.hooksPath .githooks
+
+msg_file="$1"
+
+case ":$PATH:" in
+  *:/usr/bin:*) ;;
+  *) PATH="/usr/bin:$PATH" ;;
+esac
+
+subject=$(head -n 1 "$msg_file" | tr -d '\r')
+
+# skip merge commits
+case "$subject" in
+  "Merge "*) exit 0 ;;
+esac
+
+types='spec|feat|fix|test|refactor|perf|build|ci|docs|style|chore|revert'
+scopes='spec|intent|gossip|funnel|judge|security|eval|agent|core|app|ci|infra|hooks|docs|readme'
+
+fail() {
+  echo "commit-msg: REJECTED:" >&2
+  echo "  $1" >&2
+  echo "expected: <type>(<scope>)?: <subject — imperative, lowercase, <=72 chars>" >&2
+  exit 1
+}
+
+echo "$subject" | grep -Eq "^($types)(\(($scopes)\))?: [a-z0-9].*$" \
+  || fail "subject does not match <type>(<scope>)?: <lowercase subject>"
+
+# Portable UTF-8 character count (strip continuation bytes 0x80-0xBF).
+len=$(printf '%s' "$subject" | LC_ALL=C tr -d '\200-\277' | wc -c | tr -d ' ')
+[ "$len" -le 72 ] || fail "subject is $len chars (limit 72)"
+
+echo "$subject" | grep -Eq '\.$' && fail "subject must not end with a period"
+
+# Body rules — mirrors scripts/commitlint.py: a body is required for spec,
+# feat, break: blocks, and commits touching 3+ files; break: needs refs:.
+c_type=${subject%%(*}
+c_type=${c_type%%:*}
+n_files=$(git diff --cached --name-only --diff-filter=ACMR | grep -c . || true)
+needs_body=false
+case "$c_type" in
+  spec|feat) needs_body=true ;;
+esac
+[ "$n_files" -ge 3 ] && needs_body=true
+
+body_lines=$(tail -n +2 "$msg_file")
+printf '%s\n' "$body_lines" | grep -Eq '^\s*break:' && needs_body=true
+if [ "$needs_body" = true ]; then
+  content=$(printf '%s\n' "$body_lines" | grep -Ev '^\s*(break:|change:|refs:|new:|test:)' | grep -c . || true)
+  [ "$content" -ge 1 ] || fail "body required ($c_type, $n_files files)"
+fi
+if printf '%s\n' "$body_lines" | grep -Eq '^\s*break:'; then
+  printf '%s\n' "$body_lines" | grep -Eq '^\s*refs:' || fail "break: block requires a refs: line"
+fi
+
+exit 0

@@ -1,0 +1,75 @@
+#!/bin/sh
+# pre-commit hook — fail-closed gitleaks + vanguard check + one-kind-of-change.
+# Enable once per clone:  git config core.hooksPath .githooks
+
+# merge commits may mix anything
+[ -f "$(git rev-parse --git-dir)/MERGE_HEAD" ] && exit 0
+
+case ":$PATH:" in
+  *:/usr/bin:*) ;;
+  *) PATH="/usr/bin:$PATH" ;;
+esac
+
+# 1. gitleaks: block secrets and IP addresses from entering history (.gitleaks.toml).
+# Fail-closed: a missing tool blocks the commit too.
+command -v gitleaks >/dev/null 2>&1 || {
+  echo "pre-commit: BLOCKED - gitleaks not installed" >&2
+  echo "  Install: go install github.com/zricethezav/gitleaks/v8@latest" >&2
+  exit 1
+}
+gitleaks protect --staged -c .gitleaks.toml --redact --no-banner
+rc=$?
+[ "$rc" -eq 0 ] || {
+  echo "pre-commit: BLOCKED - staged content matches a leak rule (.gitleaks.toml)" >&2
+  echo "  Remove the secret, or if it is a false positive, adjust .gitleaks.toml in the same commit." >&2
+  exit 1
+}
+
+# 2. vanguard check: when .vanguard/ files are staged, verify spec structure.
+if git diff --cached --name-only -- '.vanguard/' | grep -q .; then
+  command -v vanguard >/dev/null 2>&1 || {
+    echo "pre-commit: BLOCKED - vanguard CLI not installed" >&2
+    echo "  Install: npm install -g @vanguard-lint/vanguard-spec" >&2
+    exit 1
+  }
+  vanguard check >/dev/null
+  rc=$?
+  [ "$rc" -eq 0 ] || {
+    echo "pre-commit: BLOCKED - vanguard check failed (exit $rc)" >&2
+    echo "  Run: vanguard check --format pretty" >&2
+    exit 1
+  }
+fi
+
+# 3. Prose and code never share a commit.
+prose=""
+code=""
+for f in $(git diff --cached --name-only --diff-filter=ACMR); do
+  case "$f" in
+    *.md|.vanguard/vanguard.lock)
+      prose="$prose$f
+" ;;
+    *)
+      code="$code$f
+" ;;
+  esac
+done
+
+if [ -n "$prose" ] && [ -n "$code" ]; then
+  echo "pre-commit: BLOCKED - prose and code must not share a commit" >&2
+  echo "  prose files: $(echo "$prose" | grep -c .)" >&2
+  echo "  code files:  $(echo "$code" | grep -c .)" >&2
+  echo "  Split the change: commit markdown (+ vanguard.lock) in one commit, code/config in another." >&2
+  exit 1
+fi
+
+# 4. At most one store document under .vanguard/docs/ per commit.
+store_count=$(git diff --cached --name-only -- '.vanguard/docs/' | grep -c . || true)
+if [ "$store_count" -gt 1 ]; then
+  echo "pre-commit: BLOCKED - at most one file under .vanguard/docs/ per commit" >&2
+  echo "  staged store files: $store_count" >&2
+  echo "  One document = one commit so each spec keeps isolated attestation provenance." >&2
+  exit 1
+fi
+
+exit 0
