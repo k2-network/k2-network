@@ -11,7 +11,19 @@ Dự án phát triển bài toán và hạ tầng **Intent Matching hai chiều 
 - **Bài toán con 4 (Khâu C — Phần 2):** [Chấm Lực hút hai chiều và điểm cân bằng tính tin cậy](.vanguard/docs/sub-04-pairwise-attraction.md)
 - **Bài toán con 5 (Xuyên suốt):** [Bảo mật, chống tin rác và chống Prompt Injection trong mạng mở](.vanguard/docs/sub-05-security-trust-p2p.md)
 
-## Quy trình làm việc với Vanguard
+## Thiết lập Git Hooks và Gitleaks (chạy 1 lần sau khi clone)
+
+Kích hoạt hook tại chỗ (fail-closed):
+
+```bash
+git config core.hooksPath .githooks
+```
+
+Các hook được bật:
+- **`.githooks/pre-commit`:** chạy `gitleaks protect --staged -c .gitleaks.toml` (chặn bí mật & IP), chạy `vanguard check` khi sửa `.vanguard/`, tách riêng commit tài liệu (`*.md`, `.vanguard/vanguard.lock`) với commit code/cấu hình, và giới hạn tối đa 1 tài liệu `.vanguard/docs/` mỗi commit.
+- **`.githooks/commit-msg`:** kiểm tra định dạng `<type>(<scope>)?: <lowercase subject>` (≤ 72 ký tự, bắt buộc có body cho `spec`, `feat`, `break:` hoặc commit ≥ 3 tệp).
+
+## Quy trình làm việc với Vanguard và CI
 
 Kiểm tra cấu trúc và độ tươi của toàn bộ tài liệu đặc tả:
 
@@ -24,3 +36,8 @@ Sau khi đọc lại và xác nhận từng tài liệu đã commit (chỉ ngư�
 ```bash
 vanguard observe <doc-id>
 ```
+
+GitHub Actions chạy tự động trên mọi PR và push vào `main`:
+- `gitleaks.yml`: quét toàn bộ lịch sử bằng `ghcr.io/gitleaks/gitleaks` với `.gitleaks.toml`.
+- `commit-lint.yml`: kiểm tra toàn bộ commit trong dải bằng `scripts/commitlint.py`.
+- `vanguard-check.yml`: chạy `vanguard check` kiểm tra cấu trúc và độ tươi đặc tả.
