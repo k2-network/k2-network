@@ -5,6 +5,7 @@ Dự án phát triển bài toán và hạ tầng **Intent Matching hai chiều 
 ## Danh mục tài liệu bài toán
 
 - **Bài toán tổng thể:** [Phát biểu bài toán Intent Matching phi tập trung](.vanguard/docs/intent-matching-problem.md)
+- **Bản đồ công cụ:** [Bản đồ năng lực 7 nhóm công cụ](.vanguard/docs/tool-capabilities-map.md)
 - **Bài toán con 1 (Khâu A):** [Biểu diễn và chuẩn hóa Intent tại Agent phát](.vanguard/docs/sub-01-intent-representation.md)
 - **Bài toán con 2 (Khâu B):** [Đóng gói, định tuyến và Tiết lộ tăng dần trên Mạng Gossip](.vanguard/docs/sub-02-gossip-packaging-routing.md)
 - **Bài toán con 3 (Khâu C — Phần 1):** [Thiết kế Phễu từ chối tại Peer nhận](.vanguard/docs/sub-03-rejection-funnel.md)
