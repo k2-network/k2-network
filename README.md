@@ -1,0 +1,26 @@
+# k2-network
+
+Dự án phát triển bài toán và hạ tầng **Intent Matching hai chiều tổng quát trong môi trường phi tập trung (P2P Gossip + AI Agent)**, quản lý tài liệu đặc tả bằng `vanguard-spec`.
+
+## Danh mục tài liệu bài toán
+
+- **Bài toán tổng thể:** [Phát biểu bài toán Intent Matching phi tập trung](.vanguard/docs/intent-matching-problem.md)
+- **Bài toán con 1 (Khâu A):** [Biểu diễn và chuẩn hóa Intent tại Agent phát](.vanguard/docs/sub-01-intent-representation.md)
+- **Bài toán con 2 (Khâu B):** [Đóng gói, định tuyến và Tiết lộ tăng dần trên Mạng Gossip](.vanguard/docs/sub-02-gossip-packaging-routing.md)
+- **Bài toán con 3 (Khâu C — Phần 1):** [Thiết kế Phễu từ chối tại Peer nhận](.vanguard/docs/sub-03-rejection-funnel.md)
+- **Bài toán con 4 (Khâu C — Phần 2):** [Chấm Lực hút hai chiều và điểm cân bằng tính tin cậy](.vanguard/docs/sub-04-pairwise-attraction.md)
+- **Bài toán con 5 (Xuyên suốt):** [Bảo mật, chống tin rác và chống Prompt Injection trong mạng mở](.vanguard/docs/sub-05-security-trust-p2p.md)
+
+## Quy trình làm việc với Vanguard
+
+Kiểm tra cấu trúc và độ tươi của toàn bộ tài liệu đặc tả:
+
+```bash
+vanguard check
+```
+
+Sau khi đọc lại và xác nhận từng tài liệu đã commit (chỉ người thực hiện):
+
+```bash
+vanguard observe <doc-id>
+```
