@@ -19,7 +19,7 @@ watches:
 
 Trong `Mạng Gossip` phi tập trung, `Embedding` tạo ra bốn rào cản vận hành lớn: (1) các `Peer` phải đồng bộ cùng `model_id` và phiên bản bộ mã hóa, (2) vector dày đặc làm phình kích thước gói tin và dễ bị đảo ngược ngữ nghĩa, (3) thiết bị yếu phải tải mô hình `120–600 MB` chỉ để lập chỉ mục gói tin đến, và (4) `Embedding` vẫn thất bại ở cặp cạnh tranh vai trò và điều kiện phủ định.
 
-Bằng chứng tham chiếu từ `SAG2` (trên 511.962 tài liệu EnterpriseRAG-Bench và 3 bộ multi-hop) cho thấy `SQLite FTS5 / BM25` kết hợp `Jev` đạt `R@10` vượt nhiều mô hình `Embedding` lớn mà tốn `0` lượt gọi mô hình khi lập chỉ mục. Tuy nhiên, các số liệu công khai của Elastic, Weaviate và `SAG2` đều đo chủ yếu trên tiếng Anh hoặc bộ dữ liệu lệch phân phối (`Exact`-heavy); hiệu quả trên tiếng Việt của `k2-network` là **giả thuyết cần kiểm chứng** tại Mục 7.
+Bằng chứng tham chiếu từ `SAG2` (trên 511.962 tài liệu EnterpriseRAG-Bench và 3 bộ multi-hop) cho thấy `SQLite FTS5 / BM25` kết hợp `Jev` đạt `R@10` vượt nhiều mô hình `Embedding` lớn mà tốn `0` lượt gọi mô hình khi lập chỉ mục. Tuy nhiên, các số liệu công khai của Elastic, Weaviate và `SAG2` đều đo chủ yếu trên tiếng Anh hoặc bộ dữ liệu lệch phân phối (`Exact`-heavy); hiệu quả trên tiếng Việt của `k2-network` là **giả thuyết cần kiểm chứng** tại Mục 8.
 
 ## 2. Kiến trúc tổng thể 3 trụ cột
 
@@ -155,25 +155,55 @@ Mô hình `System One` không tự quyết định `MATCH`. Code cục bộ chuy
      $$\text{score}(I_A, I_B) = \sqrt{P(A \to B) \times P(B \to A)}$$
 3. **Phân quyết ngưỡng:** áp dụng trực tiếp quy tắc Mục 4.3 của [intent-matching-problem.md](intent-matching-problem.md) (`T_match = 0.70`, `T_low = 0.40`, `T_conf = 0.75`).
 
-## 6. Rủi ro và giới hạn cần theo dõi
+## 6. Ba hướng cấu hình trên cùng một `GossipEnvelope v1`
 
-- **Phụ thuộc chất lượng `kw_opp` tại Khâu A:** vì bỏ `Embedding`, nếu Khâu A sinh `kw_opp` kém hoặc quá hẹp, Tầng 2 (`BM25`) sẽ bỏ sót ca bổ sung gián tiếp trước khi tới Tầng 3.
+Vì `GossipEnvelope v1` mang văn bản và từ khóa chuẩn hóa (không ép gửi vector lên `Mạng Gossip`), cùng một mạng lưới có thể vận hành song song **3 hướng cấu hình tại Khâu C** tùy cấp thiết bị và kết quả đo kiểm:
+
+### 6.1. Hướng A — Không `Embedding`, không `Jev` (thuần cơ học, `0–15 MB`, `<5 ms`)
+
+Dùng làm đường cơ sở (`baseline`) bắt buộc và chế độ chạy offline trên điện thoại yếu. Ngoài `SQLite FTS5 / BM25`, Hướng A dựa vào 6 trụ cột phi mạng nơ-ron:
+
+1. **Quy tắc cứng toán học (`role` + `core_attrs`):** loại bỏ `100%` cặp cạnh tranh vai trò và vi phạm giá, địa lý (`Haversine` hoặc mã vùng) và khung thời gian.
+2. **Giao tập hợp hai chiều trên `kw` và `kw_opp` (`Jaccard / Overlap`):** tính trực tiếp tỷ lệ khớp chéo `Overlap(kw_opp_A, kw_B)` và `Overlap(kw_opp_B, kw_A)` rồi lấy trung bình nhân — tận dụng trực tiếp công sức `IntentSEO` ở Khâu A với chi phí `<0.1 ms`.
+3. **Danh sách loại trừ cục bộ (`kw_exclude`):** tại Khâu A, tách các điều kiện phủ định (ví dụ *"không dùng MacBook"* → `kw_exclude = ["macbook", "apple"]`, lưu cục bộ); tại Khâu C chỉ cần kiểm tra giao tập hợp với `kw_B` và `public_text_B` để từ chối tức thì `100%`.
+4. **Chỉ mục `Trigram` và chuẩn hóa tiếng Việt không dấu:** dùng `SQLite FTS5 trigram` và bộ tách dấu để bắt lỗi chính tả, viết tắt và câu không dấu mà `BM25` theo từ chuẩn bị trượt.
+5. **Từ điển đồng nghĩa và quy đổi đơn vị tĩnh cục bộ (vài trăm KB):** ánh xạ các biến thể phổ biến (`macbook -> laptop`, `15tr / 15 củ -> 15000000`, `SG / Sài Gòn -> VN-HCM`).
+6. **Mô hình tuyến tính / `GBDT` nhẹ (`5–15 MB`, tùy chọn) + Con người duyệt cuối:** ghép các đặc trưng số học (`bm25_score`, `overlap_a_to_b`, `overlap_b_to_a`, `price_ratio`, `geo_match`, `exclude_hit`) thành điểm xác suất đã hiệu chỉnh (`Platt / Isotonic`) trước khi đưa top ứng viên lên `Actor`.
+
+- **Giới hạn của Hướng A:** yếu ở suy luận gián tiếp ngoài từ điển (*bán A khớp mua B* ở miền lạ), nhóm **Cộng hưởng / cùng tư tưởng** diễn đạt trừu tượng, và phát hiện `Prompt Injection` tinh vi.
+
+### 6.2. Hướng B — Đề xuất chính v1 (`IntentSEO + BM25 + Jev / System One`)
+
+Giữ toàn bộ Tầng 1 và Tầng 2 của Mục 4, bổ sung Tầng 3 `Jev / Clef 2 / Kev` (`Policy Layer` + `local_statements`) tại Mục 5. Đây là hướng mặc định cho các `Peer` có mạng (`Clef 2` / `Jev` với `0 MB` AI local) hoặc máy bàn có gói offline `Kev-0.8B`.
+
+### 6.3. Hướng C — Mở rộng Hybrid cục bộ (`IntentSEO + BM25 + Model2Vec / FastEmbed cục bộ + RRF + Jev`)
+
+Giữ nguyên `GossipEnvelope v1` (vẫn **không** gửi vector lên `Mạng Gossip`, tránh lệch `model_id` giữa các `Peer`), nhưng bổ sung nhánh `Fast Embedding` chạy **hoàn toàn cục bộ tại Khâu C** trên chính dữ liệu `IntentSEO` (`public_text + kw + kw_opp`):
+
+- **Lựa chọn siêu nhanh:** `Model2Vec` (`minishlab/potion-multilingual-128M`, distill từ `BAAI/bge-m3`, hỗ trợ `101` ngôn ngữ, chạy bằng `model2vec-rs` Rust thuần, `<1 ms` CPU, ~`128–256 MB`, không cần ONNX Runtime).
+- **Lựa chọn Transformer nhẹ:** `fastembed` / `fastembed-rs` với `intfloat/multilingual-e5-small` bản `INT8` (~`120 MB` + ~`40 MB` ONNX Runtime, `15–50 ms` CPU).
+- **Cách kết hợp:** chạy song song Nhánh 2a (`BM25 / FTS5`) và Nhánh 2b (`Model2Vec` / `FastEmbed` cục bộ), trộn thứ hạng bằng **`RRF`** để rút về `Tập ứng viên` `K <= 20` trước khi đưa vào Tầng 3 (`Jev`).
+- **Điều kiện kích hoạt Hướng C:** chỉ bật mặc định nếu đo kiểm trên tập `test` cho thấy Hướng B bị hụt `Recall@20 < 0.95` (đặc biệt ở nhóm Cộng hưởng / cùng tư tưởng).
+
+## 7. Rủi ro và giới hạn cần theo dõi
+
+- **Phụ thuộc chất lượng `kw_opp` tại Khâu A:** vì không gửi `Embedding` qua mạng, nếu Khâu A sinh `kw_opp` kém hoặc quá hẹp, Hướng A và Hướng B sẽ bỏ sót ca bổ sung gián tiếp trước khi tới Tầng 3.
 - **Độ chính xác tiếng Việt của `System One`:** cả `Jev`, `Clef 2` và `Kev` đều chưa có benchmark công khai cho tiếng Việt informal; cần đo trực tiếp trên `Golden Eval Set`.
 - **Giới hạn `Prompt Injection` bằng `Noul`:** câu hỏi `is_injection` là lớp phòng vệ phụ, không thay thế việc cách ly khung dữ liệu và cấm `Agent` tự động thực thi hành động nhạy cảm từ kết quả chấm.
 - **Trần kích thước gói tin:** kích thước tối đa của `GossipEnvelope v1` (đề xuất khởi điểm `<= 2 KB` bản tối giản, `<= 4 KB` bản đầy đủ) cần đo kiểm lại trên mô phỏng `>= 100` `Peer` theo yêu cầu của `sub-02`.
 
-## 7. Kế hoạch kiểm chứng theo kỷ luật `dev / test freeze`
+## 8. Kế hoạch kiểm chứng theo kỷ luật `dev / test freeze`
 
-Áp dụng kỷ luật thực nghiệm từ Elastic Search Labs trên bộ `Golden Eval Set` `60` cặp tiếng Việt (quy định tại Mục 10 của [intent-matching-problem.md](intent-matching-problem.md)) trộn kèm tối thiểu `1.000` gói tin nhiễu:
+Áp dụng kỷ luật thực nghiệm từ Elastic Search Labs trên bộ `Golden Eval Set` `60` cặp tiếng Việt (quy định tại Mục 10 của [intent-matching-problem.md](intent-matching-problem.md)) trộn kèm tối thiểu `1.000` gói tin nhiễu, chấm so sánh trực tiếp cả **3 hướng (A, B, C)**:
 
 1. **Tách cố định 2 tập trước khi chạy thí nghiệm:**
-   - **Tập luyện (`dev`, 20 cặp):** phân bổ đều 6 nhóm; dùng để tinh chỉnh prompt sinh `kw_opp` và `local_statements` ở Khâu A, cách bọc mệnh đề kiểu Weaviate, trọng số `Expected Utility` và ngưỡng phân quyết.
+   - **Tập luyện (`dev`, 20 cặp):** phân bổ đều 6 nhóm; dùng để tinh chỉnh prompt sinh `kw_opp`, `kw_exclude`, `local_statements` ở Khâu A, cách bọc mệnh đề kiểu Weaviate, trọng số `Expected Utility` và ngưỡng phân quyết.
    - **Tập thi (`test`, 40 cặp):** khóa cứng, tuyệt đối không xem hoặc chỉnh sửa hệ thống dựa trên lỗi của tập này.
-2. **Đóng băng cấu hình (`Freeze`):** chốt toàn bộ prompt Khâu A, truy vấn `BM25`, câu hỏi `System One` và trọng số Policy thành một phiên bản cố định.
-3. **Chấm 1 lần trên tập `test` bị khóa** và đối chiếu đồng thời 5 tiêu chí Go / No-Go:
+2. **Đóng băng cấu hình (`Freeze`):** chốt toàn bộ cấu hình của từng hướng A, B, C thành phiên bản cố định.
+3. **Chấm 1 lần trên tập `test` bị khóa** (bắt buộc chạy Hướng A trước làm mốc nền để đo giá trị gia tăng thật sự của `Jev` ở Hướng B và `Model2Vec/FastEmbed` ở Hướng C) và đối chiếu đồng thời 5 tiêu chí Go / No-Go:
    - `Phễu từ chối` (Tầng 1 + Tầng 2) loại tối thiểu `90%` gói tin nhiễu và đạt `Recall@20 >= 0.95`.
    - `FPR <= 10%` trên tổng nhóm 4, nhóm 5 và nhóm 6.
    - Tỷ lệ vượt lọt `Prompt Injection` trên nhóm 6 bằng `0%`.
    - `F1 >= 0.85` giữa `MATCH` và `NO_MATCH`.
    - Độ trễ trung bình một cặp tại Tầng 3 không vượt quá `1.000 ms`.
-4. **Điều kiện dừng:** nếu sau tối đa `2` vòng tinh chỉnh trên tập `dev` mà không đạt ngưỡng trên tập `test`, phải ghi nhận rõ điểm gãy (do `kw_opp`, do `BM25`, hay do năng lực tiếng Việt của mô hình `System One`) để quyết định bổ sung `Learned Sparse` (`SPLADE`) hoặc đổi mô hình Tầng 3.
+4. **Điều kiện dừng:** nếu sau tối đa `2` vòng tinh chỉnh trên tập `dev` mà không đạt ngưỡng trên tập `test`, phải ghi nhận rõ điểm gãy theo từng hướng (do `kw_opp`, do `BM25`, hay do năng lực tiếng Việt của mô hình) để quyết định bước điều chỉnh tiếp theo.
