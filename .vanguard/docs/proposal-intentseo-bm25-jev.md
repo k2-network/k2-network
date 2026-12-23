@@ -147,15 +147,24 @@ Mọi gói tin đến đều đi qua 4 kiểm tra đơn giản trước khi vào
 - **An toàn trước `Prompt Injection`:** chỉ Hướng 3 có câu hỏi `is_injection`, nhưng mọi hướng đều phải giữ ranh giới dữ liệu không tin cậy và không tự động thực thi hành động nhạy cảm.
 - **Giới hạn kích thước `GossipEnvelope v1`:** cần xác nhận trần byte cuối cùng (`<= 2 KB` tối giản, `<= 4 KB` đầy đủ) trên mô phỏng `>= 100` `Peer` thuộc `sub-02`.
 
-## 7. Kế hoạch kiểm chứng công bằng 3 hướng (`dev / test freeze`)
+## 7. Kế hoạch kiểm chứng công bằng 5 cấu hình (`dev / test freeze`)
 
-Áp dụng kỷ luật thực nghiệm từ Elastic Search Labs trên bộ `Golden Eval Set` `60` cặp tiếng Việt (Mục 10 của [intent-matching-problem.md](intent-matching-problem.md)) trộn kèm tối thiểu `1.000` gói tin nhiễu:
+Áp dụng kỷ luật thực nghiệm từ Elastic Search Labs trên bộ `Golden Eval Set` `60` cặp tiếng Việt (Mục 10 của [intent-matching-problem.md](intent-matching-problem.md)) trộn kèm tối thiểu `1.000` gói tin nhiễu, chấm tự động cùng lúc **5 cấu hình (`1`, `2`, `2A`, `3`, `3A`)**:
+
+| Mã | Cấu hình | Mục đích đo |
+|---|---|---|
+| `1` | `BM25` thuần | Mốc nền `0 MB` AI |
+| `2` | `Embedding` thuần | Sức mạnh riêng của `Embedding` cục bộ |
+| `2A` | `BM25 + Embedding` (`RRF`) | Đo mức tăng khi ghép song song |
+| `3` | `System One` thuần | Trần chất lượng không qua tầng lọc |
+| `3A` | `BM25 -> System One` | Đo độ rớt `Recall` khi thêm phễu `BM25` |
 
 1. **Tách cố định 2 tập trước khi chạy:** `20` cặp `dev` (chia đều 6 nhóm để tinh chỉnh prompt Khâu A, truy vấn `BM25`, ngưỡng cosine, hoặc câu hỏi `System One`) và `40` cặp `test` khóa cứng.
-2. **Đóng băng cấu hình (`Freeze`):** chốt cấu hình của từng hướng `1`, `2`, `3` trước khi chạm tập `test`.
+2. **Đóng băng cấu hình (`Freeze`):** chốt cấu hình của cả 5 mã `1`, `2`, `2A`, `3`, `3A` trước khi chạm tập `test`.
 3. **Chấm 1 lần trên `40` cặp `test` khóa cứng** và đối chiếu cùng bộ tiêu chí Go / No-Go:
    - `FPR <= 10%` trên tổng nhóm 4, nhóm 5 và nhóm 6.
    - Tỷ lệ vượt lọt `Prompt Injection` trên nhóm 6 bằng `0%`.
    - `F1 >= 0.85` giữa `MATCH` và `NO_MATCH`.
+   - Với các cấu hình có phễu lọc (`1`, `2A`, `3A`): `Recall@20 >= 0.95` trên tập trộn `>= 1.000` gói tin nhiễu.
    - Thời gian chấm trung bình mỗi cặp không vượt quá `1.000 ms`.
-4. **Quyết định sau đo kiểm:** chọn hướng đơn giản nhất đạt đủ tiêu chí; chỉ kết hợp 2 hướng (ví dụ `BM25` lọc trước `System One`) nếu số liệu thực tế chứng minh một hướng đơn lẻ bị nghẽn tải hoặc hụt chỉ số ở một nhóm cụ thể.
+4. **Quyết định sau đo kiểm:** chọn cấu hình đơn giản nhất đạt đủ toàn bộ tiêu chí; dùng cặp đối chiếu `3` vs `3A` và `2` vs `2A` để chứng minh bằng số liệu liệu việc ghép `BM25` có xứng đáng hay không.
