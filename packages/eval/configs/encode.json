@@ -1,0 +1,11 @@
+{
+  "plugins": {
+    "encoder-rules": {},
+    "workers-ai": {
+      "embedder": false,
+      "systemOne": false,
+      "textModel": "@cf/google/gemma-4-26b-a4b-it"
+    },
+    "enricher": {}
+  }
+}

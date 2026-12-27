@@ -1,0 +1,46 @@
+{
+  "name": "@k2-network/eval",
+  "version": "0.1.0",
+  "description": "Golden set, noise generator, metrics and runner for k2-network receivers",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "source": "./src/index.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "data",
+    "configs"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "bin": {
+    "k2-eval": "./dist/cli.js"
+  },
+  "dependencies": {
+    "@k2-network/protocol": "0.1.0",
+    "@k2-network/core": "0.1.0",
+    "@k2-network/loader": "0.1.0",
+    "@k2-network/plugin-gates": "0.1.0",
+    "@k2-network/plugin-encoder-rules": "0.1.0",
+    "@k2-network/plugin-enricher": "0.1.0",
+    "@k2-network/plugin-bm25": "0.1.0",
+    "@k2-network/plugin-embedding": "0.1.0",
+    "@k2-network/plugin-systemone": "0.1.0",
+    "@k2-network/plugin-workers-ai": "0.1.0"
+  },
+  "peerDependencies": {
+    "cordis": "4.0.0-rc.16"
+  },
+  "devDependencies": {
+    "cordis": "4.0.0-rc.16"
+  }
+}

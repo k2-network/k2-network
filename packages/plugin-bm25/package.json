@@ -1,0 +1,33 @@
+{
+  "name": "@k2-network/plugin-bm25",
+  "version": "0.1.0",
+  "description": "In-memory BM25 retriever and judge",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "source": "./src/index.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22.18"
+  },
+  "dependencies": {
+    "@k2-network/protocol": "0.1.0",
+    "@k2-network/core": "0.1.0"
+  },
+  "peerDependencies": {
+    "cordis": "4.0.0-rc.16"
+  },
+  "devDependencies": {
+    "cordis": "4.0.0-rc.16"
+  }
+}

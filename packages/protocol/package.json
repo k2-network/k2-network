@@ -1,0 +1,23 @@
+{
+  "name": "@k2-network/protocol",
+  "version": "0.1.0",
+  "description": "Intent, GossipEnvelope and MatchResult contract for k2-network",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "source": "./src/index.ts",
+      "default": "./dist/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=22.18"
+  }
+}

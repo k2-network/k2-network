@@ -1,0 +1,38 @@
+{
+  "files": [],
+  "references": [
+    {
+      "path": "packages/protocol"
+    },
+    {
+      "path": "packages/core"
+    },
+    {
+      "path": "packages/plugin-gates"
+    },
+    {
+      "path": "packages/plugin-encoder-rules"
+    },
+    {
+      "path": "packages/plugin-enricher"
+    },
+    {
+      "path": "packages/plugin-bm25"
+    },
+    {
+      "path": "packages/plugin-embedding"
+    },
+    {
+      "path": "packages/plugin-systemone"
+    },
+    {
+      "path": "packages/plugin-workers-ai"
+    },
+    {
+      "path": "packages/loader"
+    },
+    {
+      "path": "packages/eval"
+    }
+  ]
+}

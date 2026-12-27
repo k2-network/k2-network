@@ -9,6 +9,7 @@ Thumbs.db
 # Build artifacts
 node_modules/
 dist/
+*.tsbuildinfo
 target/
 __pycache__/
 *.pyc

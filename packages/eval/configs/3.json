@@ -1,0 +1,13 @@
+{
+  "plugins": {
+    "gates": {
+      "packetsPerMinute": 100000
+    },
+    "workers-ai": {
+      "embedder": false,
+      "systemOne": "@cf/cloudflare/clef-2",
+      "textModel": false
+    },
+    "systemone": {}
+  }
+}

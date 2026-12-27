@@ -1,0 +1,24 @@
+{
+ "plugins": {
+  "gates": {
+   "packetsPerMinute": 100000
+  },
+  "workers-ai": {
+   "embedder": "@cf/baai/bge-m3",
+   "systemOne": false,
+   "textModel": false
+  },
+  "bm25": {
+   "calibration": {
+    "slope": 0.3113,
+    "intercept": -2.085
+   }
+  },
+  "embedding": {
+   "calibration": {
+    "slope": 16.68,
+    "intercept": -10.14
+   }
+  }
+ }
+}

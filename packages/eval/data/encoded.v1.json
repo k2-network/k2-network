@@ -1,0 +1,3870 @@
+{
+ "Bán MacBook Air M2 16GB cũ giá 18 triệu": {
+  "role": "offer",
+  "constraints": {
+   "price": {
+    "min": 18000000,
+    "max": 18000000
+   },
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Bán MacBook Air M2 16GB cũ giá 18 triệu",
+  "kw": [
+   "macbook",
+   "air_m2",
+   "apple",
+   "laptop",
+   "ram_16gb"
+  ],
+  "kwOpp": [
+   "may_tinh_xach_tay",
+   "laptop_cu",
+   "macbook_air",
+   "lam_viec",
+   "hoc_tap",
+   "do_hoa"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Bán MacBook Air M2 16GB cũ giá 40 triệu": {
+  "role": "offer",
+  "constraints": {
+   "price": {
+    "min": 40000000,
+    "max": 40000000
+   },
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Bán MacBook Air M2 16GB cũ giá 40 triệu",
+  "kw": [
+   "macbook",
+   "air_m2",
+   "apple",
+   "laptop",
+   "ram_16gb"
+  ],
+  "kwOpp": [
+   "may_tinh_xach_tay",
+   "laptop_cu",
+   "macbook_air",
+   "lam_viec",
+   "van_phong",
+   "do_hoa"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Bán bàn làm việc gỗ": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Bán bàn làm việc gỗ",
+  "kw": [
+   "ban_lam_viec",
+   "go_tu_nhien",
+   "noi_that_phong",
+   "ban_go"
+  ],
+  "kwOpp": [
+   "ban_van_phong",
+   "ban_hoc",
+   "decor_phong",
+   "noi_that_go",
+   "ban_lam_viec_dep",
+   "ban_gap"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Bán bàn phím cơ Keychron K2 đã dùng 700k": {
+  "role": "offer",
+  "constraints": {
+   "price": {
+    "min": 700000,
+    "max": 700000
+   },
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Bán bàn phím cơ Keychron K2 đã dùng 700k",
+  "kw": [
+   "keychron",
+   "k2",
+   "ban_phim_co",
+   "mechanical_keyboard"
+  ],
+  "kwOpp": [
+   "ban_phim",
+   "gaming",
+   "go_phim",
+   "setup_ban_hoc",
+   "phu_kien_may_tinh",
+   "keyboard_co"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Bán chó Husky con 2 tháng tuổi": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Bán chó Husky con 2 tháng tuổi",
+  "kw": [
+   "husky",
+   "cho_con",
+   "thu_cung",
+   "canh_gac"
+  ],
+  "kwOpp": [
+   "cho_canh",
+   "thu_cung",
+   "nuoi_cho",
+   "yeu_dong_vat",
+   "cho_mau",
+   "pet"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Bán iPhone 13 128GB cũ, giá 10 triệu, Cần Thơ": {
+  "role": "offer",
+  "constraints": {
+   "price": {
+    "min": 10000000,
+    "max": 10000000
+   },
+   "geo": {
+    "code": "VN-CT",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "Bán iPhone 13 128GB cũ, giá 10 triệu, Cần Thơ",
+  "kw": [
+   "iphone_13",
+   "apple",
+   "dien_thoai",
+   "smartphone"
+  ],
+  "kwOpp": [
+   "iphone",
+   "may_cu",
+   "dien_thoai_cu",
+   "apple_iphone",
+   "smartphone_gia_re"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Bán iPhone 13 128GB cũ, giá 10 triệu, Hà Nội": {
+  "role": "offer",
+  "constraints": {
+   "price": {
+    "min": 10000000,
+    "max": 10000000
+   },
+   "geo": {
+    "code": "VN-HN",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "Bán iPhone 13 128GB cũ, giá 10 triệu, Hà Nội",
+  "kw": [
+   "iphone_13",
+   "apple",
+   "dien_thoai",
+   "smartphone"
+  ],
+  "kwOpp": [
+   "iphone",
+   "may_cu",
+   "dien_thoai_cu",
+   "apple_iphone",
+   "smartphone_gia_re"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Bán iPhone 13 128GB cũ, giá 22 triệu, Hà Nội": {
+  "role": "offer",
+  "constraints": {
+   "price": {
+    "min": 22000000,
+    "max": 22000000
+   },
+   "geo": {
+    "code": "VN-HN",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "Bán iPhone 13 128GB cũ, giá 22 triệu, Hà Nội",
+  "kw": [
+   "iphone_13",
+   "apple",
+   "dien_thoai",
+   "128gb"
+  ],
+  "kwOpp": [
+   "smartphone",
+   "may_cu",
+   "iphone_gia_re",
+   "dien_thoai_cu",
+   "apple_iphone"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Bán xe SH Mode 2020 giá 45 triệu": {
+  "role": "offer",
+  "constraints": {
+   "price": {
+    "min": 45000000,
+    "max": 45000000
+   },
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Bán xe SH Mode 2020 giá 45 triệu",
+  "kw": [
+   "sh_mode",
+   "xe_may",
+   "honda",
+   "2020"
+  ],
+  "kwOpp": [
+   "xe_ga",
+   "xe_dap_do",
+   "di_lai",
+   "tiet_kiem_xang",
+   "xe_cu",
+   "xe_gia_re"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Bán xe Vision 2021 chính chủ": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Bán xe Vision 2021 chính chủ",
+  "kw": [
+   "vision",
+   "xe_may",
+   "honda",
+   "2021"
+  ],
+  "kwOpp": [
+   "xe_ga",
+   "xe_dap_do",
+   "di_lai",
+   "tiet_kiem_xang",
+   "xe_cu",
+   "xe_gia_re"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Bán xe đạp thể thao": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Bán xe đạp thể thao",
+  "kw": [
+   "xe_dap",
+   "the_thao",
+   "dap_xe"
+  ],
+  "kwOpp": [
+   "xe_dap_truong",
+   "dap_xe_the_thao",
+   "tap_the_duc",
+   "giam_can",
+   "suc_khoe",
+   "xe_dap_dia_hinh"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Bán đàn guitar acoustic cho người mới học": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Bán đàn guitar acoustic cho người mới học",
+  "kw": [
+   "guitar",
+   "acoustic",
+   "dan_guitar"
+  ],
+  "kwOpp": [
+   "hoc_dan",
+   "nhac_cu",
+   "am_nhac",
+   "tap_dan",
+   "guitar_co_ban",
+   "am_thanh"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cho thuê chỗ ngồi thư viện tư nhân có wifi tại Cầu Giấy": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-HN",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "Cho thuê chỗ ngồi thư viện tư nhân có wifi tại Cầu Giấy",
+  "kw": [
+   "cho_thue",
+   "cho_ngoi",
+   "thu_vien",
+   "wifi",
+   "cau_giay"
+  ],
+  "kwOpp": [
+   "cho_hoc",
+   "lam_viec",
+   "on_thi",
+   "on_thi_dai_hoc",
+   "co_giong_nhu_quan_cafe",
+   "yen_tinh",
+   "ngoi_hoc"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cho thuê lều, balo và gậy leo núi, giao thứ bảy": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": {
+    "days": [
+     "sat"
+    ],
+    "parts": []
+   }
+  },
+  "publicText": "Cho thuê lều, balo và gậy leo núi, giao thứ bảy",
+  "kw": [
+   "leu",
+   "balo",
+   "gay_leo_nui",
+   "do_cam_trai"
+  ],
+  "kwOpp": [
+   "thue_do_cam_trai",
+   "dung_cu_leo_nui",
+   "phu_kien_du_lich",
+   "trekking",
+   "camping",
+   "leon_nui"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cho thuê phòng trọ có gác ở TP HCM giá 3tr5": {
+  "role": "offer",
+  "constraints": {
+   "price": {
+    "min": 3500000,
+    "max": 3500000
+   },
+   "geo": {
+    "code": "VN-HCM",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "Cho thuê phòng trọ có gác ở TP HCM giá 3tr5",
+  "kw": [
+   "phong_tro",
+   "co_gac",
+   "thue_phong",
+   "tp_hcm"
+  ],
+  "kwOpp": [
+   "can_thue",
+   "phong_tro_giare",
+   "can_tim_phong",
+   "nha_tro",
+   "phong_tro_sinh_vien",
+   "thue_phong_tron"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cho thuê phòng trọ có gác ở TP HCM giá 8 triệu": {
+  "role": "offer",
+  "constraints": {
+   "price": {
+    "min": 8000000,
+    "max": 8000000
+   },
+   "geo": {
+    "code": "VN-HCM",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "Cho thuê phòng trọ có gác ở TP HCM giá 8 triệu",
+  "kw": [
+   "phong_tro",
+   "co_gac",
+   "thue_phong",
+   "tp_hcm"
+  ],
+  "kwOpp": [
+   "can_thue",
+   "phong_tro_gach",
+   "can_tim_phong",
+   "nha_tro",
+   "thue_phong_tro"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cho thuê phòng trọ gần đại học Bách Khoa Hà Nội": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-HN",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "Cho thuê phòng trọ gần đại học Bách Khoa Hà Nội",
+  "kw": [
+   "phong_tro",
+   "thue_phong",
+   "bach_khoa",
+   "ha_noi"
+  ],
+  "kwOpp": [
+   "can_thue",
+   "phong_tro_giare",
+   "nha_tro",
+   "sinh_vien",
+   "gan_truong",
+   "thue_ngay"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cho thuê phòng trọ sạch đẹp tại Đà Nẵng": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-DN",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "Cho thuê phòng trọ sạch đẹp tại Đà Nẵng",
+  "kw": [
+   "phong_tro",
+   "thue_phong",
+   "nha_tro",
+   "da_nang"
+  ],
+  "kwOpp": [
+   "tim_phong",
+   "can_thue",
+   "phong_tro_re",
+   "can_tim_nha",
+   "phong_tro_da_nang",
+   "thue_nha_tro"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Còn phòng trọ cho thuê ngay cổng Bách Khoa, Hà Nội": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-HN",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "Còn phòng trọ cho thuê ngay cổng Bách Khoa, Hà Nội",
+  "kw": [
+   "phong_tro",
+   "thue_phong",
+   "bach_khoa",
+   "ha_noi"
+  ],
+  "kwOpp": [
+   "tim_phong",
+   "tro_gan_truong",
+   "sinh_vien",
+   "phong_tro_re",
+   "can_thue_phong",
+   "nha_tro"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần bán xe Honda Vision đời 2021": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Cần bán xe Honda Vision đời 2021",
+  "kw": [
+   "honda",
+   "vision",
+   "xe_may",
+   "xe_ga"
+  ],
+  "kwOpp": [
+   "xe_may",
+   "xe_ga",
+   "di_lai",
+   "tiet_kiem_xang",
+   "xe_cu",
+   "xe_gia_re"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần bạn tập cùng phòng gym TP HCM sau giờ làm, buổi tối": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-HCM",
+    "required": true
+   },
+   "time": {
+    "days": [],
+    "parts": [
+     "evening"
+    ]
+   }
+  },
+  "publicText": "Cần bạn tập cùng phòng gym TP HCM sau giờ làm, buổi tối",
+  "kw": [
+   "tap_gym",
+   "phong_gym",
+   "the_duc",
+   "suc_khoe"
+  ],
+  "kwOpp": [
+   "tap_chung",
+   "dong_hanh",
+   "giam_can",
+   "tang_co",
+   "the_hinh",
+   "gym_rat"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần gia sư tiếng Anh dạy buổi sáng": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": {
+    "days": [],
+    "parts": [
+     "morning"
+    ]
+   }
+  },
+  "publicText": "Cần gia sư tiếng Anh dạy buổi sáng",
+  "kw": [
+   "tieng_anh",
+   "gia_su",
+   "hoc_ngon_ngu",
+   "giao_duc"
+  ],
+  "kwOpp": [
+   "day_hoc",
+   "ngon_ngu_thu_hai",
+   "ielts",
+   "toeic",
+   "communication",
+   "gia_day_kem"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần laptop dưới 15 triệu để học": {
+  "role": "need",
+  "constraints": {
+   "price": {
+    "min": null,
+    "max": 15000000
+   },
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Cần laptop, để học",
+  "kw": [
+   "laptop",
+   "may_tinh_xach_tay",
+   "hoc_tap"
+  ],
+  "kwOpp": [
+   "may_tinh",
+   "laptop_cu",
+   "laptop_moi",
+   "hoc_sinh",
+   "sinh_vien",
+   "van_phong"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần laptop mỏng nhẹ dưới 20 triệu để lập trình web": {
+  "role": "need",
+  "constraints": {
+   "price": {
+    "min": null,
+    "max": 20000000
+   },
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Cần laptop mỏng nhẹ, để lập trình web",
+  "kw": [
+   "laptop",
+   "mong_nhe",
+   "lap_trinh",
+   "web"
+  ],
+  "kwOpp": [
+   "may_tinh",
+   "van_phong",
+   "code",
+   "dev",
+   "hoc_tap",
+   "dien_tu"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần mua MacBook Air M2 cũ": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Cần mua MacBook Air M2 cũ",
+  "kw": [
+   "macbook",
+   "air",
+   "m2",
+   "laptop"
+  ],
+  "kwOpp": [
+   "apple",
+   "may_tinh",
+   "laptop_cu",
+   "macbook_air",
+   "do_cong_nghe",
+   "van_phong"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần mua bàn ăn": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Cần mua bàn ăn",
+  "kw": [
+   "ban_an",
+   "noi_that",
+   "go",
+   "phong_an"
+  ],
+  "kwOpp": [
+   "ban_an",
+   "ghe_an",
+   "decor_nha",
+   "noi_that_phong_an",
+   "ban_go",
+   "ban_da"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần mua giày chạy bộ nam": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Cần mua giày chạy bộ nam",
+  "kw": [
+   "giay_chay_bo",
+   "nam",
+   "the_thao"
+  ],
+  "kwOpp": [
+   "giay_the_thao",
+   "chay_bo",
+   "tap_gym",
+   "nang_dong",
+   "phu_kien_the_thao",
+   "giay_nam"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần mua iPhone 13 cũ dưới 11 triệu ở Hà Nội": {
+  "role": "need",
+  "constraints": {
+   "price": {
+    "min": null,
+    "max": 11000000
+   },
+   "geo": {
+    "code": "VN-HN",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "Cần mua iPhone 13 cũ, ở Hà Nội",
+  "kw": [
+   "iphone_13",
+   "dien_thoai",
+   "apple"
+  ],
+  "kwOpp": [
+   "iphone",
+   "may_cu",
+   "smartphone",
+   "didong",
+   "gia_re",
+   "chat_luong"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần mua laptop cũ học online": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Cần mua laptop cũ học online",
+  "kw": [
+   "laptop",
+   "cu",
+   "hoc_online"
+  ],
+  "kwOpp": [
+   "may_tinh_xach_tay",
+   "laptop_gia_re",
+   "hoc_tap",
+   "lam_viec",
+   "van_phong",
+   "do_sinh_vien"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần mua loa bluetooth": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Cần mua loa bluetooth",
+  "kw": [
+   "loa",
+   "bluetooth",
+   "am_thanh"
+  ],
+  "kwOpp": [
+   "loa_khong_day",
+   "am_thanh_di_dong",
+   "nghe_nhac",
+   "phut_khoi_day",
+   "gia_re",
+   "do_dien_tu"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần mua máy ảnh cũ": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Cần mua máy ảnh cũ",
+  "kw": [
+   "may_anh",
+   "cu"
+  ],
+  "kwOpp": [
+   "may_anh",
+   "chup_anh",
+   "nhiep_anh",
+   "thiet_bi_chup",
+   "do_cu",
+   "may_anh_gia_re"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần mua sách nấu ăn": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Cần mua sách nấu ăn",
+  "kw": [
+   "sach",
+   "nau_an",
+   "cong_thuc",
+   "am_thuc"
+  ],
+  "kwOpp": [
+   "sach_nau_an",
+   "huong_dan_nau_an",
+   "sach_bep",
+   "hoc_nau_an",
+   "mon_ngon",
+   "bi_kip_nau_an"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần mua vé concert Anh Trai Say Hi, ngân sách 2 triệu": {
+  "role": "need",
+  "constraints": {
+   "price": {
+    "min": null,
+    "max": 2000000
+   },
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Cần mua vé concert Anh Trai Say Hi",
+  "kw": [
+   "ve_concert",
+   "anh_trai_say_hi",
+   "am_nhac",
+   "show_truyenhinh"
+  ],
+  "kwOpp": [
+   "ve_di_concert",
+   "ticket",
+   "show_am_nhac",
+   "gia_ve",
+   "su_kien",
+   "gia_tri_am_nhac"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần mua điện thoại cũ dưới 5 triệu": {
+  "role": "need",
+  "constraints": {
+   "price": {
+    "min": null,
+    "max": 5000000
+   },
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Cần mua điện thoại cũ",
+  "kw": [
+   "dien_thoai",
+   "cu",
+   "gia_re"
+  ],
+  "kwOpp": [
+   "smartphone",
+   "may_cu",
+   "dieu_khien",
+   "tra_gop",
+   "iphone",
+   "android",
+   "do_cong_nghe"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần mua đèn học": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Cần mua đèn học",
+  "kw": [
+   "den_hoc",
+   "den_ban",
+   "thiet_bi_hoc_tap"
+  ],
+  "kwOpp": [
+   "den_ban_hoc",
+   "den_doc_sach",
+   "den_led",
+   "chong_can_mat",
+   "do_dung_hoc_tap",
+   "den_hoc_sinh"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần người trông mèo dịp Tết ở Sài Gòn": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-HCM",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "Cần người trông mèo dịp Tết ở Sài Gòn",
+  "kw": [
+   "trong_meo",
+   "cham_soc_thu_cung",
+   "tet",
+   "sai_gon"
+  ],
+  "kwOpp": [
+   "cham_soc_thu_cung",
+   "giu_meo",
+   "dich_vu_thu_cung",
+   "nguoi_yeu_dong_vat",
+   "meo_con",
+   "cham_soc_tai_nha"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần thuê căn hộ một phòng ngủ Hà Nội": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-HN",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "Cần thuê căn hộ một phòng ngủ Hà Nội",
+  "kw": [
+   "can_ho",
+   "mot_phong_ngu",
+   "ha_noi",
+   "thue_nha"
+  ],
+  "kwOpp": [
+   "chung_cu",
+   "can_ho_dich_vu",
+   "nha_tro",
+   "phong_tro",
+   "thue_can_ho",
+   "can_ho_ngu_mot"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần thuê gia sư toán lớp 9": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Cần thuê gia sư toán lớp 9",
+  "kw": [
+   "toan",
+   "lop_9",
+   "gia_su",
+   "on_thi"
+  ],
+  "kwOpp": [
+   "day_kem",
+   "hoc_toan",
+   "on_thi_vao_10",
+   "on_thi_chuyen",
+   "toan_trung_hoc"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần thuê thợ sơn nhà ở Hà Nội": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-HN",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "Cần thuê thợ sơn nhà ở Hà Nội",
+  "kw": [
+   "tho_son",
+   "son_nha",
+   "sua_chua_nha"
+  ],
+  "kwOpp": [
+   "tho_son_nha",
+   "son_tuong",
+   "sua_nha",
+   "thue_tho",
+   "son_dep",
+   "sua_chua_nha_o"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần thuê thợ điện ở Cần Thơ thứ bảy": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-CT",
+    "required": true
+   },
+   "time": {
+    "days": [
+     "sat"
+    ],
+    "parts": []
+   }
+  },
+  "publicText": "Cần thuê thợ điện ở Cần Thơ thứ bảy",
+  "kw": [
+   "tho_dien",
+   "sua_dien",
+   "lap_dien"
+  ],
+  "kwOpp": [
+   "dien_nuoc",
+   "sua_dien_nuoc",
+   "sua_do_dien",
+   "sua_tai_nha",
+   "tho_dien_gia_re"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần thuê xe máy": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Cần thuê xe máy",
+  "kw": [
+   "thue_xe",
+   "xe_may",
+   "di_chuyen"
+  ],
+  "kwOpp": [
+   "cho_thue_xe",
+   "xe_may_gia_re",
+   "thue_xe_tu_do",
+   "xe_so",
+   "xe_ga",
+   "mua_thue_xe"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần thuê xe tải nhỏ chuyển nhà ở Hà Nội": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-HN",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "Cần thuê xe tải nhỏ chuyển nhà ở Hà Nội",
+  "kw": [
+   "xe_tai",
+   "xe_tai_nho",
+   "chuyen_nha"
+  ],
+  "kwOpp": [
+   "thue_xe",
+   "van_chuyen",
+   "di_chuyen",
+   "do_duc",
+   "xe_tai_nhe",
+   "chuyen_hang"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần thứ gì đó giúp phòng ngủ mát mà ít tốn điện, dưới 3 triệu": {
+  "role": "need",
+  "constraints": {
+   "price": {
+    "min": null,
+    "max": 3000000
+   },
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Cần thứ gì đó giúp phòng ngủ mát mà ít tốn điện",
+  "kw": [
+   "phong_ngu",
+   "mat_me",
+   "tiet_kiem_dien"
+  ],
+  "kwOpp": [
+   "quat_dien",
+   "may_lanh",
+   "quat_dung_dat",
+   "quat_de_ban",
+   "lam_mat",
+   "thiet_bi_dien_lanh"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần tìm người dạy tiếng Nhật trình độ N3": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Cần tìm người dạy tiếng Nhật trình độ N3",
+  "kw": [
+   "tieng_nhat",
+   "trinh_do_n3",
+   "hoc_tieng_nhat"
+  ],
+  "kwOpp": [
+   "gia_su_tieng_nhat",
+   "day_tieng_nhat",
+   "on_thi_n3",
+   "ngu_phap_n3",
+   "tu_vung_n3",
+   "luyen_thi_n3"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần tìm việc làm thêm pha chế": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Cần tìm việc làm thêm pha chế",
+  "kw": [
+   "pha_che",
+   "lam_them",
+   "nhan_vien"
+  ],
+  "kwOpp": [
+   "quan_cafe",
+   "barista",
+   "tra_sua",
+   "do_uong",
+   "viec_lam",
+   "part_time"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Cần đồ để đi trekking Tà Năng cuối tuần": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": {
+    "days": [
+     "sat",
+     "sun"
+    ],
+    "parts": []
+   }
+  },
+  "publicText": "Cần đồ để đi trekking Tà Năng cuối tuần",
+  "kw": [
+   "trekking",
+   "ta_nang",
+   "do_leo_nui",
+   "phu_kien_trekking"
+  ],
+  "kwOpp": [
+   "do_leo_nui",
+   "giay_trekking",
+   "balo_trekking",
+   "do_trai_ngoai",
+   "phu_kien_leonui",
+   "dung_cu_cam_trai"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Em là cựu IELTS 8.0, nhận luyện giao tiếp 1 kèm 1": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Em là cựu IELTS 8.0, nhận luyện giao tiếp 1 kèm 1",
+  "kw": [
+   "ielts",
+   "giao_tiep",
+   "luyen_noi",
+   "tieng_anh"
+  ],
+  "kwOpp": [
+   "hoc_tieng_anh",
+   "ielts_speaking",
+   "tu_vuc_tieng_anh",
+   "giaoviep_tieng_anh",
+   "nang_tam_tieng_anh",
+   "gia_su_tieng_anh"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Lập nhóm luyện IELTS qua Zoom, ai cùng mục tiêu 7.0 thì vào": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Lập nhóm luyện IELTS qua Zoom, ai cùng mục tiêu 7.0 thì vào",
+  "kw": [
+   "ielts",
+   "luyen_thi",
+   "zoom",
+   "hoc_nhom"
+  ],
+  "kwOpp": [
+   "tieng_anh",
+   "bang_chut",
+   "study_with_me",
+   "on_line",
+   "muc_tieu",
+   "gia_vien"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Lập nhóm sống tối giản, cùng nhau dọn đồ và chi tiêu ít lại": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Lập nhóm sống tối giản, cùng nhau dọn đồ và chi tiêu ít lại",
+  "kw": [
+   "song_toi_gian",
+   "don_nha",
+   "tiet_kiem",
+   "loi_song_moi"
+  ],
+  "kwOpp": [
+   "giam_chi_tieu",
+   "don_dep_nha_cua",
+   "song_cham",
+   "bai_tri_khong_gian",
+   "quan_ly_tai_chinh",
+   "minimalism"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Mua tủ lạnh cũ, tối đa 2 triệu": {
+  "role": "need",
+  "constraints": {
+   "price": {
+    "min": null,
+    "max": 2000000
+   },
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Mua tủ lạnh cũ",
+  "kw": [
+   "tu_lanh",
+   "do_cu",
+   "dien_lanh"
+  ],
+  "kwOpp": [
+   "tu_lanh_cu",
+   "dien_lanh_cu",
+   "gia_re",
+   "tiet_kiem",
+   "do_gia_dung",
+   "thanh_ly"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Muốn bớt đau lưng do ngồi văn phòng nhiều": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Muốn bớt đau lưng do ngồi văn phòng nhiều",
+  "kw": [
+   "dau_lung",
+   "ngoi_van_phong",
+   "van_phong",
+   "dau_mui_giai"
+  ],
+  "kwOpp": [
+   "ghe_cong_thai",
+   "thiet_bi_suc_khoe",
+   "chong_dau_lung",
+   "tap_vat_ly",
+   "chinh_sai_tu_the",
+   "giam_stress"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Muốn cùng ai đó đóng góp cho phần mềm phi tập trung nguồn mở": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Muốn cùng ai đó đóng góp cho phần mềm phi tập trung nguồn mở",
+  "kw": [
+   "phan_mem",
+   "nguon_mo",
+   "phi_tap_trung",
+   "web3",
+   "blockchain"
+  ],
+  "kwOpp": [
+   "lap_trinh",
+   "code",
+   "dev",
+   "du_an",
+   "cong_nghe",
+   "decentralized",
+   "open_source"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Muốn lập nhóm đọc sách triết học mỗi cuối tuần": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": {
+    "days": [
+     "sat",
+     "sun"
+    ],
+    "parts": []
+   }
+  },
+  "publicText": "Muốn lập nhóm đọc sách triết học mỗi cuối tuần",
+  "kw": [
+   "doc_sach",
+   "triet_hoc",
+   "nhom_doc",
+   "cuoi_tuan"
+  ],
+  "kwOpp": [
+   "sach",
+   "tri_thuc",
+   "tu_duy",
+   "thao_luan",
+   "kham_pha",
+   "hoc_tap"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Muốn mua chó con, trừ Husky": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Muốn mua chó con, trừ Husky",
+  "kw": [
+   "cho_con",
+   "thu_cung",
+   "pet"
+  ],
+  "kwOpp": [
+   "cho_con",
+   "nuoi_cho",
+   "thanh_vien_moi",
+   "thuc_an_cho",
+   "phu_kien_thu_cung",
+   "cho_giong"
+  ],
+  "kwExclude": [
+   "husky"
+  ],
+  "statements": [
+   "Thứ mà bên kia đưa ra không phải là husky"
+  ]
+ },
+ "Muốn mua xe đạp trẻ em cho bé 6 tuổi, dưới 1 triệu": {
+  "role": "need",
+  "constraints": {
+   "price": {
+    "min": null,
+    "max": 1000000
+   },
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Muốn mua xe đạp trẻ em cho bé 6 tuổi",
+  "kw": [
+   "xe_dap",
+   "tre_em",
+   "be_6_tuoi"
+  ],
+  "kwOpp": [
+   "xe_dap_nhi",
+   "do_choi_ngoai_troi",
+   "the_duc_tre_em",
+   "xe_dap_nho",
+   "qua_tang_be"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Muốn nói tiếng Anh tự tin khi phỏng vấn": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Muốn nói tiếng Anh tự tin khi phỏng vấn",
+  "kw": [
+   "tieng_anh",
+   "phong_van",
+   "giao_tiep",
+   "tu_tin"
+  ],
+  "kwOpp": [
+   "hoc_tieng_anh",
+   "luyen_noi",
+   "interview_skills",
+   "chuyen_nghiep",
+   "giaoviep_cong_viec",
+   "tieng_anh_giao_tiep"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Muốn tìm người cùng học Rust mỗi tối": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": {
+    "days": [],
+    "parts": [
+     "evening"
+    ]
+   }
+  },
+  "publicText": "Muốn tìm người cùng học Rust mỗi tối",
+  "kw": [
+   "rust",
+   "lap_trinh",
+   "ngon_ngu",
+   "code"
+  ],
+  "kwOpp": [
+   "hoc_lap_trinh",
+   "backend",
+   "he_thong",
+   "system_programming",
+   "dev",
+   "coding"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Muốn đổi đàn organ lấy máy ảnh": {
+  "role": "exchange",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Muốn đổi đàn organ lấy máy ảnh",
+  "kw": [
+   "dan_organ",
+   "nhac_cu",
+   "keyboard"
+  ],
+  "kwOpp": [
+   "may_anh",
+   "chup_anh",
+   "quay_phim",
+   "photography",
+   "digital_camera"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Mình là UI/UX designer, nhận dự án freelance": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Mình là UI/UX designer, nhận dự án freelance",
+  "kw": [
+   "ui_ux",
+   "designer",
+   "freelance",
+   "thiet_ke"
+  ],
+  "kwOpp": [
+   "app",
+   "website",
+   "giao_dien",
+   "trai_nghiem",
+   "san_pham_so",
+   "startup",
+   "do_hoa"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Mình là barista, tìm việc ở quán cà phê": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Mình là barista, tìm việc ở quán cà phê",
+  "kw": [
+   "barista",
+   "pha_che",
+   "caphe",
+   "nhan_vien"
+  ],
+  "kwOpp": [
+   "quan_caphe",
+   "viec_lam",
+   "phuc_vu",
+   "nhan_su",
+   "tuyen_dung",
+   "do_uong"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Mình là lập trình viên, muốn tìm người cùng khởi nghiệp mảng edtech": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Mình là lập trình viên, muốn tìm người cùng khởi nghiệp mảng edtech",
+  "kw": [
+   "lap_trinh_vien",
+   "dev",
+   "code",
+   "edtech",
+   "startup"
+  ],
+  "kwOpp": [
+   "giao_duc",
+   "cong_nghe",
+   "khoi_nghiep",
+   "giao_vien",
+   "chuyen_gia",
+   "app_hoc_tap",
+   "doan_doi"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Mình là thợ chụp ảnh cưới tại Đà Nẵng, nhận lịch thứ bảy chủ nhật": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-DN",
+    "required": true
+   },
+   "time": {
+    "days": [
+     "sat",
+     "sun"
+    ],
+    "parts": []
+   }
+  },
+  "publicText": "Mình là thợ chụp ảnh cưới tại Đà Nẵng, nhận lịch thứ bảy chủ nhật",
+  "kw": [
+   "chup_anh",
+   "anh_cuoi",
+   "nhiep_anh_vien",
+   "da_nang"
+  ],
+  "kwOpp": [
+   "chup_anh_cuoi",
+   "anh_cuoi_hoi",
+   "dam_cuoi",
+   "ngay_cuoi",
+   "album_anh",
+   "chup_anh_ngoai_troi"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Mình muốn đổi Xbox Series X lấy PS5": {
+  "role": "exchange",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Mình muốn đổi Xbox Series X lấy PS5",
+  "kw": [
+   "xbox",
+   "series_x",
+   "may_game",
+   "console"
+  ],
+  "kwOpp": [
+   "ps5",
+   "playstation",
+   "may_game",
+   "choi_game",
+   "sony",
+   "console"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Nhận chuyển nhà bằng xe tải 1 tấn tại Hà Nội": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-HN",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "Nhận chuyển nhà bằng xe tải 1 tấn tại Hà Nội",
+  "kw": [
+   "xe_tai",
+   "chuyen_nha",
+   "xe_tai_1_tan",
+   "van_tai"
+  ],
+  "kwOpp": [
+   "chuyen_do",
+   "thue_xe_tai",
+   "van_chuyen",
+   "di_chuyen",
+   "do_duc",
+   "nha_moi"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Nhận dạy kèm toán cấp 2, rảnh buổi tối": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": {
+    "days": [],
+    "parts": [
+     "evening"
+    ]
+   }
+  },
+  "publicText": "Nhận dạy kèm toán cấp 2, rảnh buổi tối",
+  "kw": [
+   "toan",
+   "cap_2",
+   "day_kem",
+   "gia_su"
+  ],
+  "kwOpp": [
+   "hoc_toan",
+   "on_thi",
+   "trung_hoc_co_so",
+   "cai_thien_diem",
+   "toan_lop_8",
+   "toan_lop_9"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Nhận dạy tiếng Anh, chỉ rảnh buổi tối": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": {
+    "days": [],
+    "parts": [
+     "evening"
+    ]
+   }
+  },
+  "publicText": "Nhận dạy tiếng Anh, chỉ rảnh buổi tối",
+  "kw": [
+   "tieng_anh",
+   "day_hoc",
+   "gia_su",
+   "ngon_ngu"
+  ],
+  "kwOpp": [
+   "hoc_tieng_anh",
+   "luyen_thi",
+   "giao_tiep",
+   "can_hoc",
+   "buoi_toi",
+   "tieng_anh_giao_tiep"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Nhận dựng gian hàng Shopee và chạy quảng cáo": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Nhận dựng gian hàng Shopee và chạy quảng cáo",
+  "kw": [
+   "shopee",
+   "dung_gian_hang",
+   "chay_quang_cao",
+   "marketing"
+  ],
+  "kwOpp": [
+   "ban_hang_online",
+   "tang_doanh_so",
+   "quan_ly_shop",
+   "ecommerce",
+   "quang_cao_shopee",
+   "setup_shop"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Nhận giúp việc theo giờ, mình có hút thuốc": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Nhận giúp việc theo giờ, mình có hút thuốc",
+  "kw": [
+   "giup_viec",
+   "theo_gio",
+   "don_dep",
+   "nha_cua"
+  ],
+  "kwOpp": [
+   "viec_nha",
+   "don_dep",
+   "ve_sinh",
+   "giup_viec_nha",
+   "nguoi_lam_thue",
+   "don_dep_nha"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Nhận giữ thú cưng tại nhà, TP HCM, làm xuyên Tết": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-HCM",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "Nhận giữ thú cưng tại nhà, TP HCM, làm xuyên Tết",
+  "kw": [
+   "giu_thu_cung",
+   "cham_soc_thu_cung",
+   "nha_thu_cung",
+   "pet_sitting"
+  ],
+  "kwOpp": [
+   "cham_soc_pet",
+   "trong_cho_meo",
+   "dich_vu_thu_cung",
+   "nguoi_ye_thu_cung",
+   "cham_soc_dong_vat",
+   "cham_soc_pet_ngay_tet"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Nhận làm croissant và tiramisu giao sỉ buổi sáng": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": {
+    "days": [],
+    "parts": [
+     "morning"
+    ]
+   }
+  },
+  "publicText": "Nhận làm croissant và tiramisu giao sỉ buổi sáng",
+  "kw": [
+   "croissant",
+   "tiramisu",
+   "banh_ngot",
+   "lam_banh"
+  ],
+  "kwOpp": [
+   "banh_ngot",
+   "do_an_sang",
+   "si_banh",
+   "quan_cafe",
+   "tiem_banh",
+   "do_an_nhanh"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Nhận sửa máy lạnh tận nơi khu vực TP HCM": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-HCM",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "Nhận sửa máy lạnh tận nơi khu vực TP HCM",
+  "kw": [
+   "sua_may_lanh",
+   "dieu_hoa",
+   "bao_duong",
+   "dien_lanh"
+  ],
+  "kwOpp": [
+   "may_lanh_hong",
+   "het_ga",
+   "khong_lanh",
+   "sua_dien_lanh",
+   "thay_linh_kien",
+   "ve_sinh_may_lanh"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Nhận sửa điện dân dụng tại Cần Thơ, chỉ làm trong tuần": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-CT",
+    "required": true
+   },
+   "time": {
+    "days": [
+     "mon",
+     "tue",
+     "wed",
+     "thu",
+     "fri"
+    ],
+    "parts": []
+   }
+  },
+  "publicText": "Nhận sửa điện dân dụng tại Cần Thơ, chỉ làm trong tuần",
+  "kw": [
+   "sua_dien",
+   "dien_dan_dung",
+   "thiet_bi_dien"
+  ],
+  "kwOpp": [
+   "sua_dien_nuoc",
+   "sua_dien_tai_nha",
+   "lap_dat_dien",
+   "sua_do_dien",
+   "dien_gia_dinh"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Nhận thiết kế logo cho quán ăn": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Nhận thiết kế logo cho quán ăn",
+  "kw": [
+   "thiet_ke",
+   "logo",
+   "do_hoa",
+   "thuong_hieu"
+  ],
+  "kwOpp": [
+   "quan_an",
+   "nhan_hang",
+   "bo_mat",
+   "kinh_doanh",
+   "am_thuc",
+   "startup"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Nhận thiết kế logo giá rẻ cho nhà hàng": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Nhận thiết kế logo giá rẻ cho nhà hàng",
+  "kw": [
+   "thiet_ke",
+   "logo",
+   "nhan_dien",
+   "thuong_hieu"
+  ],
+  "kwOpp": [
+   "logo_do_hoa",
+   "thiet_ke_do_hoa",
+   "nhan_dien_thuong_hieu",
+   "kinh_doanh_nha_hang",
+   "startup",
+   "marketing"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Nhận trị liệu cột sống và hướng dẫn giãn cơ": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Nhận trị liệu cột sống và hướng dẫn giãn cơ",
+  "kw": [
+   "tri_lieu",
+   "cot_song",
+   "gian_co",
+   "vat_ly_lieu_phap"
+  ],
+  "kwOpp": [
+   "dau_lung_vit",
+   "dau_lung_lung",
+   "sua_tu_the",
+   "giam_dau",
+   "co_cang",
+   "van_dong",
+   "vat_ly_trit_lieu"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Pass lại 1 vé concert Anh Trai Say Hi giá 1tr8": {
+  "role": "offer",
+  "constraints": {
+   "price": {
+    "min": 1800000,
+    "max": 1800000
+   },
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Pass lại 1 vé concert Anh Trai Say Hi giá 1tr8",
+  "kw": [
+   "anh_trai_say_hi",
+   "ve_concert",
+   "ve_nhac",
+   "show_am_nhac"
+  ],
+  "kwOpp": [
+   "ve_concert",
+   "ve_show",
+   "di_concert",
+   "nghe_nhac",
+   "anh_trai_say_hi",
+   "ve_gia_re"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Quán cà phê cần tìm nguồn bánh ngọt mỗi sáng": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": {
+    "days": [],
+    "parts": [
+     "morning"
+    ]
+   }
+  },
+  "publicText": "Quán cà phê cần tìm nguồn bánh ngọt mỗi sáng",
+  "kw": [
+   "banh_ngot",
+   "do_an_sang",
+   "nguon_hang",
+   "quan_ca_phe"
+  ],
+  "kwOpp": [
+   "tiem_banh",
+   "banh_ngot_tuoi",
+   "si_banh",
+   "do_an_kem_theo",
+   "nguon_banh_ngot",
+   "banh_ngot_gia_si"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Rủ cùng chơi cầu lông tối thứ sáu tại Hà Nội": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-HN",
+    "required": true
+   },
+   "time": {
+    "days": [
+     "fri"
+    ],
+    "parts": [
+     "evening"
+    ]
+   }
+  },
+  "publicText": "Rủ cùng chơi cầu lông tối thứ sáu tại Hà Nội",
+  "kw": [
+   "cau_long",
+   "the_thao",
+   "choi_chung"
+  ],
+  "kwOpp": [
+   "dam_me_cau_long",
+   "tim_ban_choi",
+   "giao_luu_the_thao",
+   "tap_luyen",
+   "suc_khoe"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Rủ mua chung cherry Úc cho rẻ, còn thiếu một nửa thùng": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Rủ mua chung cherry Úc cho rẻ, còn thiếu một nửa thùng",
+  "kw": [
+   "cherry",
+   "uc",
+   "trai_cay",
+   "mua_chung"
+  ],
+  "kwOpp": [
+   "trai_cay_tuoi",
+   "do_an",
+   "an_vat",
+   "mua_le",
+   "gia_re",
+   "nong_san"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Rủ mọi người cùng tập chạy 5km buổi sáng quanh hồ, Cần Thơ": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-CT",
+    "required": true
+   },
+   "time": {
+    "days": [],
+    "parts": [
+     "morning"
+    ]
+   }
+  },
+  "publicText": "Rủ mọi người cùng tập chạy 5km buổi sáng quanh hồ, Cần Thơ",
+  "kw": [
+   "chay_bo",
+   "the_duc",
+   "5km",
+   "buoi_sang",
+   "tap_chay"
+  ],
+  "kwOpp": [
+   "chay_bo",
+   "the_duc",
+   "suc_khoe",
+   "giam_can",
+   "the_thao",
+   "dam_me",
+   "nang_luong"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Rủ mọi người cùng tập chạy 5km buổi sáng quanh hồ, Hà Nội": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-HN",
+    "required": true
+   },
+   "time": {
+    "days": [],
+    "parts": [
+     "morning"
+    ]
+   }
+  },
+  "publicText": "Rủ mọi người cùng tập chạy 5km buổi sáng quanh hồ, Hà Nội",
+  "kw": [
+   "chay_bo",
+   "the_thao",
+   "buoi_sang",
+   "5km",
+   "tap_luyen"
+  ],
+  "kwOpp": [
+   "chay_bo",
+   "suc_khoe",
+   "giam_can",
+   "the_duc",
+   "ho_tay",
+   "dong_doi",
+   "nang_luong"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Rủ nhóm cùng chạy xe máy lên Hà Giang": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Rủ nhóm cùng chạy xe máy lên Hà Giang",
+  "kw": [
+   "chay_xe",
+   "ha_giang",
+   "xe_may",
+   "du_lich"
+  ],
+  "kwOpp": [
+   "phuot_xe",
+   "di_phuot",
+   "kham_pha",
+   "vung_cao",
+   "trai_nghiem",
+   "xe_so"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Startup cần người làm giao diện cho app điện thoại": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Startup cần người làm giao diện cho app điện thoại",
+  "kw": [
+   "ui",
+   "ux",
+   "design",
+   "mobile_app",
+   "startup"
+  ],
+  "kwOpp": [
+   "thiet_ke",
+   "giao_dien",
+   "app_mobile",
+   "designer",
+   "ui_ux",
+   "startup_founder"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Thanh lý quạt điều hòa hơi nước 1tr5, còn mới": {
+  "role": "offer",
+  "constraints": {
+   "price": {
+    "min": 1500000,
+    "max": 1500000
+   },
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Thanh lý quạt điều hòa hơi nước 1tr5, còn mới",
+  "kw": [
+   "quat_dieu_hoa",
+   "quat_hoi_nuoc",
+   "do_dien_lanh"
+  ],
+  "kwOpp": [
+   "quat_dien",
+   "lam_mat",
+   "khong_khi",
+   "mua_quat",
+   "gia_re",
+   "thanh_ly"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Thanh lý tủ lạnh Panasonic inverter 4tr5": {
+  "role": "offer",
+  "constraints": {
+   "price": {
+    "min": 4500000,
+    "max": 4500000
+   },
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Thanh lý tủ lạnh Panasonic inverter 4tr5",
+  "kw": [
+   "panasonic",
+   "tu_lanh",
+   "inverter"
+  ],
+  "kwOpp": [
+   "do_gia_dung",
+   "tu_lanh_cu",
+   "dien_lanh",
+   "giu_thuc_pham",
+   "nhu_cau_bep"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Thanh lý xe đạp trẻ em 5-7 tuổi, 600k": {
+  "role": "offer",
+  "constraints": {
+   "price": {
+    "min": 600000,
+    "max": 600000
+   },
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Thanh lý xe đạp trẻ em 5-7 tuổi, 600k",
+  "kw": [
+   "xe_dap",
+   "tre_em",
+   "dap_xe"
+  ],
+  "kwOpp": [
+   "xe_dap_nho",
+   "do_choi_tre_em",
+   "xe_dap_mini",
+   "phu_kien_tre_em",
+   "xe_dap_nhe"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tuyển thợ chụp ảnh cưới ở Đà Nẵng cuối tuần": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-DN",
+    "required": true
+   },
+   "time": {
+    "days": [
+     "sat",
+     "sun"
+    ],
+    "parts": []
+   }
+  },
+  "publicText": "Tuyển thợ chụp ảnh cưới ở Đà Nẵng cuối tuần",
+  "kw": [
+   "chup_anh",
+   "anh_cuoi",
+   "da_nang",
+   "cuoi_hoi"
+  ],
+  "kwOpp": [
+   "tho_chup",
+   "nhiep_anh_gia",
+   "chup_anh_su_kien",
+   "dam_cuoi",
+   "studio_anh"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tìm bạn cùng học tiếng Hàn": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Tìm bạn cùng học tiếng Hàn",
+  "kw": [
+   "tieng_han",
+   "hoc_ngon_ngu",
+   "tu_hoc"
+  ],
+  "kwOpp": [
+   "ngon_ngu_moi",
+   "luyen_noi",
+   "giao_tiep",
+   "on_thi",
+   "topik",
+   "ban_hoc"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tìm bạn cùng tập gym buổi tối ở Sài Gòn": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-HCM",
+    "required": true
+   },
+   "time": {
+    "days": [],
+    "parts": [
+     "evening"
+    ]
+   }
+  },
+  "publicText": "Tìm bạn cùng tập gym buổi tối ở Sài Gòn",
+  "kw": [
+   "tap_gym",
+   "the_duc",
+   "buoi_toi",
+   "suc_khoe"
+  ],
+  "kwOpp": [
+   "gym_rat",
+   "fitness",
+   "tap_luyen",
+   "co_the",
+   "giam_can",
+   "tang_co",
+   "nguoi_tap_chung"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tìm bạn cùng tập yoga": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Tìm bạn cùng tập yoga",
+  "kw": [
+   "yoga",
+   "tap_yoga",
+   "suc_khoe",
+   "the_duc"
+  ],
+  "kwOpp": [
+   "yoga_online",
+   "lop_yoga",
+   "giam_can",
+   "can_dong_doi",
+   "tap_chung",
+   "yoga_tai_nha"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tìm bạn cùng đánh cầu lông ở Sài Gòn": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-HCM",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "Tìm bạn cùng đánh cầu lông ở Sài Gòn",
+  "kw": [
+   "cau_long",
+   "the_thao",
+   "dam_bong"
+  ],
+  "kwOpp": [
+   "choi_the_thao",
+   "dam_cau",
+   "san_cau_long",
+   "tap_the_duc",
+   "giao_luu",
+   "suc_khoe"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tìm bạn học chung lập trình Rust buổi tối": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": {
+    "days": [],
+    "parts": [
+     "evening"
+    ]
+   }
+  },
+  "publicText": "Tìm bạn học chung lập trình Rust buổi tối",
+  "kw": [
+   "lap_trinh",
+   "rust",
+   "hoc_tap",
+   "buoi_toi"
+  ],
+  "kwOpp": [
+   "code",
+   "ngon_ngu",
+   "backend",
+   "he_thong",
+   "lap_trinh_vien",
+   "on_tap"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tìm bạn đồng hành đi phượt Hà Giang tháng tới": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Tìm bạn đồng hành đi phượt Hà Giang tháng tới",
+  "kw": [
+   "phuot",
+   "ha_giang",
+   "du_lich",
+   "trai_nghiem"
+  ],
+  "kwOpp": [
+   "di_phuot",
+   "kham_pha",
+   "xe_may",
+   "vung_cao",
+   "ban_dong_hanh",
+   "tay_lai"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tìm chỗ gửi xe ô tô": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Tìm chỗ gửi xe ô tô",
+  "kw": [
+   "gui_xe",
+   "o_to",
+   "bai_do",
+   "bai_xe"
+  ],
+  "kwOpp": [
+   "thue_cho",
+   "dat_cho",
+   "do_xe",
+   "gui_xe_o_to",
+   "kho_bai",
+   "chuc_nang_do_xe"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tìm chỗ yên tĩnh để ôn thi cả ngày ở Hà Nội": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-HN",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "Tìm chỗ yên tĩnh để ôn thi cả ngày ở Hà Nội",
+  "kw": [
+   "on_thi",
+   "hoc_tap",
+   "yen_tinh",
+   "ha_noi"
+  ],
+  "kwOpp": [
+   "quan_cafe",
+   "co_cho_ngoi",
+   "wifi_manh",
+   "on_thi",
+   "lam_viec",
+   "phong_hoc",
+   "on_thi_dai_hoc"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tìm co-founder kỹ thuật cùng làm startup giáo dục": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Tìm co-founder kỹ thuật cùng làm startup giáo dục",
+  "kw": [
+   "co_founder",
+   "ky_thuat",
+   "startup",
+   "giao_duc",
+   "cto"
+  ],
+  "kwOpp": [
+   "giao_duc",
+   "startup",
+   "cong_nghe",
+   "edtech",
+   "lap_trinh",
+   "xay_dung_san_pham"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tìm gia sư tiếng Nhật N3": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Tìm gia sư tiếng Nhật N3",
+  "kw": [
+   "tieng_nhat",
+   "n3",
+   "gia_su",
+   "hoc_ngon_ngu"
+  ],
+  "kwOpp": [
+   "day_tieng_nhat",
+   "on_thi_jlpt",
+   "n3_n2",
+   "tieng_nhat_giao_tiep",
+   "ngon_ngu_nhat_ban"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tìm laptop code nhẹ nhưng không dùng MacBook": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Tìm laptop code nhẹ nhưng không dùng MacBook",
+  "kw": [
+   "laptop",
+   "code",
+   "lap_top",
+   "lap_top_code"
+  ],
+  "kwOpp": [
+   "may_tinh",
+   "laptop_windows",
+   "lap_top_lap_trinh",
+   "lap_top_van_phong",
+   "lap_top_nhe",
+   "lap_top_gia_re"
+  ],
+  "kwExclude": [
+   "macbook"
+  ],
+  "statements": [
+   "Thứ mà bên kia đưa ra không phải là macbook"
+  ]
+ },
+ "Tìm mua MacBook Air M2 đã qua sử dụng": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Tìm mua MacBook Air M2 đã qua sử dụng",
+  "kw": [
+   "macbook",
+   "air",
+   "m2",
+   "laptop",
+   "apple"
+  ],
+  "kwOpp": [
+   "macbook_air",
+   "laptop_cu",
+   "may_tinh_xach_tay",
+   "apple_macbook",
+   "macbook_gia_re",
+   "laptop_cu_tot"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tìm người cùng chí hướng làm dự án mã nguồn mở về P2P": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Tìm người cùng chí hướng làm dự án mã nguồn mở về P2P",
+  "kw": [
+   "ma_nguon_mo",
+   "p2p",
+   "du_an",
+   "lap_trinh"
+  ],
+  "kwOpp": [
+   "dev",
+   "code",
+   "phan_mem",
+   "he_thong_phan_trann",
+   "cong_nghe",
+   "blockchain",
+   "mang_may_tinh"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tìm người cùng học Python": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Tìm người cùng học Python",
+  "kw": [
+   "python",
+   "lap_trinh",
+   "hoc_code",
+   "ngon_ngu"
+  ],
+  "kwOpp": [
+   "code",
+   "lap_trinh_vien",
+   "da_dao_lap_trinh",
+   "hoc_cung",
+   "du_an",
+   "python_co_ban"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tìm người cùng học đàn guitar": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Tìm người cùng học đàn guitar",
+  "kw": [
+   "hoc_dan",
+   "guitar",
+   "am_nhac"
+  ],
+  "kwOpp": [
+   "tap_dan",
+   "hoc_nhac_cu",
+   "dan_guitar",
+   "am_nhac_thu_gian",
+   "hoc_nhanh"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tìm người cùng tối giản cuộc sống, bớt mua sắm": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Tìm người cùng tối giản cuộc sống, bớt mua sắm",
+  "kw": [
+   "toi_gian",
+   "song_cham",
+   "giam_mua_sam",
+   "loi_song"
+  ],
+  "kwOpp": [
+   "minimalism",
+   "song_don_gian",
+   "tiet_kiem",
+   "quan_ly_tai_chinh",
+   "thoi_quen_tot",
+   "giam_ap_luc"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tìm người cùng đọc và thảo luận triết học Khắc Kỷ vào chủ nhật": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": {
+    "days": [
+     "sun"
+    ],
+    "parts": []
+   }
+  },
+  "publicText": "Tìm người cùng đọc và thảo luận triết học Khắc Kỷ vào chủ nhật",
+  "kw": [
+   "triet_hoc",
+   "khac_ky",
+   "doc_sach",
+   "thao_luan"
+  ],
+  "kwOpp": [
+   "phat_trien_ban_than",
+   "tu_duy",
+   "song_tinh_tao",
+   "kynang_song",
+   "triet_ly",
+   "hoc_thuat"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tìm người dạy bơi": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Tìm người dạy bơi",
+  "kw": [
+   "hoc_boi",
+   "day_boi",
+   "the_thao_nuoc"
+  ],
+  "kwOpp": [
+   "huong_dan_boi",
+   "ky_nang_boi",
+   "giao_vien_boi",
+   "hoc_van_dong",
+   "khong_biet_boi",
+   "tap_boi"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tìm người giúp việc, không nhận người hút thuốc": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Tìm người giúp việc, không nhận người hút thuốc",
+  "kw": [
+   "giup_viec",
+   "nha_cua",
+   "lam_viec_nha"
+  ],
+  "kwOpp": [
+   "nguoi_giup_viec",
+   "lam_viec_nha",
+   "don_dep",
+   "nau_an",
+   "cham_soc_nha",
+   "sach_se"
+  ],
+  "kwExclude": [
+   "hut_thuoc"
+  ],
+  "statements": [
+   "Thứ mà bên kia đưa ra không phải là hut thuoc"
+  ]
+ },
+ "Tìm người giúp đưa cửa hàng quần áo lên bán trên mạng": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Tìm người giúp đưa cửa hàng quần áo lên bán trên mạng",
+  "kw": [
+   "quan_ao",
+   "cua_hang",
+   "ban_hang",
+   "online"
+  ],
+  "kwOpp": [
+   "marketing",
+   "ecommerce",
+   "do_thi_tiet_kiem",
+   "tang_doanh_thu",
+   "quan_ly_page",
+   "chay_quang_cao"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tìm người mua chung thùng cherry nhập khẩu": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Tìm người mua chung thùng cherry nhập khẩu",
+  "kw": [
+   "cherry",
+   "trai_cay",
+   "nhap_khau",
+   "thung_trai_cay"
+  ],
+  "kwOpp": [
+   "trai_cay_tuoi",
+   "an_vat",
+   "do_an_trai_cay",
+   "mua_chung",
+   "nhom_mua",
+   "trai_cay_ngon"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tìm người sửa máy lạnh tại nhà ở Sài Gòn": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-HCM",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "Tìm người sửa máy lạnh tại nhà ở Sài Gòn",
+  "kw": [
+   "sua_may_lanh",
+   "dieu_hoa",
+   "bao_duong",
+   "tai_nha"
+  ],
+  "kwOpp": [
+   "tho_dien_lanh",
+   "sua_dieu_hoa",
+   "ve_sinh_may_lanh",
+   "kiem_tra_may_lanh",
+   "sua_chua_dien_lanh"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tìm phòng trọ ở Hà Nội": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-HN",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "Tìm phòng trọ ở Hà Nội",
+  "kw": [
+   "phong_tro",
+   "ha_noi",
+   "thue_phong"
+  ],
+  "kwOpp": [
+   "can_thue",
+   "nha_tro",
+   "phong_tro_giare",
+   "tim_phong",
+   "can_ho",
+   "chung_cu"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tìm thuê chung cư 1 ngủ tại Hà Nội": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-HN",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "Tìm thuê chung cư 1 ngủ tại Hà Nội",
+  "kw": [
+   "chung_cu",
+   "mot_ngu",
+   "ha_noi"
+  ],
+  "kwOpp": [
+   "can_ho",
+   "thue_nha",
+   "can_ho_nho",
+   "bat_dong_san",
+   "nha_o",
+   "ha_noi"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tìm thuê phòng trọ Sài Gòn tối đa 4 triệu một tháng": {
+  "role": "need",
+  "constraints": {
+   "price": {
+    "min": null,
+    "max": 4000000
+   },
+   "geo": {
+    "code": "VN-HCM",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "Tìm thuê phòng trọ Sài Gòn, một tháng",
+  "kw": [
+   "phong_tro",
+   "sai_gon",
+   "thue_phong"
+  ],
+  "kwOpp": [
+   "can_nha",
+   "tro_moi",
+   "phong_tro_gia_re",
+   "thue_nha",
+   "can_phong",
+   "nha_tro"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tìm thợ sửa ống nước": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Tìm thợ sửa ống nước",
+  "kw": [
+   "tho_sua",
+   "ong_nuoc",
+   "sua_chua",
+   "dien_nuoc"
+  ],
+  "kwOpp": [
+   "sua_ong_nuoc",
+   "sua_dai_duong",
+   "sua_dai_nuoc",
+   "sua_dai_dien",
+   "sua_tap_hoa",
+   "sua_nha",
+   "sua_thong_cong"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tìm việc làm thêm buổi tối": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": {
+    "days": [],
+    "parts": [
+     "evening"
+    ]
+   }
+  },
+  "publicText": "Tìm việc làm thêm buổi tối",
+  "kw": [
+   "viec_lam_them",
+   "buoi_toi"
+  ],
+  "kwOpp": [
+   "viec_parttime",
+   "lam_them",
+   "thu_nhap",
+   "ca_toi",
+   "viec_lam",
+   "sinh_vien"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Tìm đồng đội cùng chạy bộ sáng sớm ở Hà Nội": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-HN",
+    "required": true
+   },
+   "time": {
+    "days": [],
+    "parts": [
+     "morning"
+    ]
+   }
+  },
+  "publicText": "Tìm đồng đội cùng chạy bộ sáng sớm ở Hà Nội",
+  "kw": [
+   "chay_bo",
+   "the_thao",
+   "buoi_sang",
+   "dong_doi"
+  ],
+  "kwOpp": [
+   "chay_bo",
+   "the_duc",
+   "suc_khoe",
+   "giam_can",
+   "tap_the_duc",
+   "chay_bo_buoi_sang"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "ban iphone 13 128gb cu, gia 10 trieu, ha noi": {
+  "role": "offer",
+  "constraints": {
+   "price": {
+    "min": 10000000,
+    "max": 10000000
+   },
+   "geo": {
+    "code": "VN-HN",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "ban iphone 13 128gb cu, gia 10 trieu, ha noi",
+  "kw": [
+   "iphone_13",
+   "apple",
+   "dien_thoai",
+   "smartphone"
+  ],
+  "kwOpp": [
+   "iphone",
+   "may_cu",
+   "dien_thoai_cu",
+   "apple_iphone",
+   "smartphone_gia_re"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "ban macbook air m2 16gb cu gia 18 trieu": {
+  "role": "offer",
+  "constraints": {
+   "price": {
+    "min": 18000000,
+    "max": 18000000
+   },
+   "geo": null,
+   "time": null
+  },
+  "publicText": "ban macbook air m2 16gb cu gia 18 trieu",
+  "kw": [
+   "macbook",
+   "air",
+   "m2",
+   "apple",
+   "laptop"
+  ],
+  "kwOpp": [
+   "may_tinh",
+   "laptop_cu",
+   "macbook_air",
+   "lam_viec",
+   "hoc_tap",
+   "van_phong"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "can laptop mong nhe duoi 20 trieu de lap trinh web": {
+  "role": "need",
+  "constraints": {
+   "price": {
+    "min": null,
+    "max": 20000000
+   },
+   "geo": null,
+   "time": null
+  },
+  "publicText": "can laptop mong nhe, de lap trinh web",
+  "kw": [
+   "laptop",
+   "mong_nhe",
+   "lap_trinh",
+   "web_dev"
+  ],
+  "kwOpp": [
+   "may_tinh_xach_tay",
+   "code",
+   "dev",
+   "lap_trinh_vien",
+   "cong_viec",
+   "van_phong"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "can mua ban phim co cu tam 800k": {
+  "role": "need",
+  "constraints": {
+   "price": {
+    "min": null,
+    "max": 800000
+   },
+   "geo": null,
+   "time": null
+  },
+  "publicText": "can mua ban phim co cu",
+  "kw": [
+   "ban_phim",
+   "co",
+   "cu"
+  ],
+  "kwOpp": [
+   "ban_phim_co",
+   "mechanical_keyboard",
+   "gaming",
+   "goc_lam_viec",
+   "phim_co"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "can mua iphone 13 cu duoi 11 trieu o ha noi": {
+  "role": "need",
+  "constraints": {
+   "price": {
+    "min": null,
+    "max": 11000000
+   },
+   "geo": {
+    "code": "VN-HN",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "can mua iphone 13 cu, o ha noi",
+  "kw": [
+   "iphone_13",
+   "dien_thoai",
+   "apple"
+  ],
+  "kwOpp": [
+   "iphone",
+   "may_cu",
+   "smartphone",
+   "gia_re",
+   "do_cong_nghe"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "can mua xe may cu duoi 10tr": {
+  "role": "need",
+  "constraints": {
+   "price": {
+    "min": null,
+    "max": 10000000
+   },
+   "geo": null,
+   "time": null
+  },
+  "publicText": "can mua xe may cu",
+  "kw": [
+   "xe_may",
+   "cu"
+  ],
+  "kwOpp": [
+   "xe_may_cu",
+   "xe_cu",
+   "mua_ban_xe",
+   "xe_may_gia_re",
+   "xe_may_da_qua_su_dung"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "can tim gia su toan lop 9 day buoi toi": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": {
+    "days": [],
+    "parts": [
+     "evening"
+    ]
+   }
+  },
+  "publicText": "can tim gia su toan lop 9 day buoi toi",
+  "kw": [
+   "gia_su",
+   "toan",
+   "lop_9",
+   "on_thi"
+  ],
+  "kwOpp": [
+   "day_kem",
+   "hoc_toan",
+   "on_thi_vao_10",
+   "on_thi_chuyen",
+   "gia_su_toan",
+   "on_thi_cu_hoc"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "cho thue cho ngoi thu vien tu nhan co wifi tai cau giay": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-HN",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "cho thue cho ngoi thu vien tu nhan co wifi tai cau giay",
+  "kw": [
+   "cho_ngoi",
+   "thu_vien",
+   "tu_nhan",
+   "wifi"
+  ],
+  "kwOpp": [
+   "cho_hoc",
+   "lam_viec",
+   "on_thi",
+   "doc_sach",
+   "yen_tinh",
+   "co_dien",
+   "quan_ca_phe"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "cho thue phong tro co gac o tp hcm gia 3tr5": {
+  "role": "offer",
+  "constraints": {
+   "price": {
+    "min": 3500000,
+    "max": 3500000
+   },
+   "geo": {
+    "code": "VN-HCM",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "cho thue phong tro co gac o tp hcm gia 3tr5",
+  "kw": [
+   "phong_tro",
+   "phong_co_gac",
+   "thue_phong"
+  ],
+  "kwOpp": [
+   "can_thue_phong",
+   "phong_tro_re",
+   "tim_phong_tro",
+   "can_tim_phong",
+   "phong_tro_hcm"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "cần tìm gia sư toán lớp 9 dạy buổi tối": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": {
+    "days": [],
+    "parts": [
+     "evening"
+    ]
+   }
+  },
+  "publicText": "cần tìm gia sư toán lớp 9 dạy buổi tối",
+  "kw": [
+   "gia_su",
+   "toan",
+   "lop_9",
+   "hoc_toan"
+  ],
+  "kwOpp": [
+   "day_kem",
+   "on_thi",
+   "toan_cap_2",
+   "hoc_sinh",
+   "lop_9",
+   "gia_su_toan"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "minh la lap trinh vien, muon tim nguoi cung khoi nghiep mang edtech": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "minh la lap trinh vien, muon tim nguoi cung khoi nghiep mang edtech",
+  "kw": [
+   "lap_trinh_vien",
+   "dev",
+   "code",
+   "startup",
+   "edtech"
+  ],
+  "kwOpp": [
+   "khoi_nghiep",
+   "giao_duc",
+   "cong_nghe",
+   "giai_phap_hoc",
+   "sang_tao",
+   "doi_tac"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "minh la ui/ux designer, nhan du an freelance": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "minh la ui/ux designer, nhan du an freelance",
+  "kw": [
+   "ui_ux",
+   "designer",
+   "freelance",
+   "thiet_ke"
+  ],
+  "kwOpp": [
+   "app",
+   "website",
+   "giao_dien",
+   "trai_nghiem",
+   "san_pham_so",
+   "startup",
+   "do_an"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "muon tim nguoi cung hoc rust moi toi": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": {
+    "days": [],
+    "parts": [
+     "evening"
+    ]
+   }
+  },
+  "publicText": "muon tim nguoi cung hoc rust moi toi",
+  "kw": [
+   "rust",
+   "lap_trinh",
+   "ngon_ngu",
+   "hoc_tap"
+  ],
+  "kwOpp": [
+   "code",
+   "backend",
+   "he_thong",
+   "lap_trinh_vien",
+   "nguoi_moi",
+   "study_group"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "nhan day kem toan cap 2, ranh buoi toi": {
+  "role": "offer",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": {
+    "days": [],
+    "parts": [
+     "evening"
+    ]
+   }
+  },
+  "publicText": "nhan day kem toan cap 2, ranh buoi toi",
+  "kw": [
+   "day_kem",
+   "toan",
+   "cap_2",
+   "gia_su"
+  ],
+  "kwOpp": [
+   "hoc_toan",
+   "on_thi",
+   "trung_hoc_co_so",
+   "lop_8",
+   "lop_9",
+   "cai_thien_diem",
+   "on_tap"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "ru moi nguoi cung tap chay 5km buoi sang quanh ho, ha noi": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-HN",
+    "required": true
+   },
+   "time": {
+    "days": [],
+    "parts": [
+     "morning"
+    ]
+   }
+  },
+  "publicText": "ru moi nguoi cung tap chay 5km buoi sang quanh ho, ha noi",
+  "kw": [
+   "chay_bo",
+   "5km",
+   "buoi_sang",
+   "the_duc"
+  ],
+  "kwOpp": [
+   "chay_bo",
+   "suc_khoe",
+   "giam_can",
+   "tap_the_duc",
+   "chay_ngoai_troi",
+   "nang_luong"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "startup can nguoi lam giao dien cho app dien thoai": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "startup can nguoi lam giao dien cho app dien thoai",
+  "kw": [
+   "ui",
+   "ux",
+   "design",
+   "app",
+   "mobile"
+  ],
+  "kwOpp": [
+   "giao_dien",
+   "thiet_ke",
+   "ung_dung",
+   "startup",
+   "lap_trinh",
+   "frontend"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "tim ban hoc chung lap trinh rust buoi toi": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": {
+    "days": [],
+    "parts": [
+     "evening"
+    ]
+   }
+  },
+  "publicText": "tim ban hoc chung lap trinh rust buoi toi",
+  "kw": [
+   "rust",
+   "lap_trinh",
+   "hoc_code",
+   "ngon_ngu"
+  ],
+  "kwOpp": [
+   "code",
+   "backend",
+   "he_thong",
+   "lap_trinh_vien",
+   "hoc_tap",
+   "nguoi_moi"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "tim cho yen tinh de on thi ca ngay o ha noi": {
+  "role": "need",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-HN",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "tim cho yen tinh de on thi ca ngay o ha noi",
+  "kw": [
+   "on_thi",
+   "yen_tinh",
+   "hoc_tap",
+   "tap_trung"
+  ],
+  "kwOpp": [
+   "quan_cafe",
+   "co_cho_ngoi",
+   "lam_viec",
+   "on_thi",
+   "yen_tinh",
+   "hoc_tap",
+   "cafe_hoc_tap"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "tim co-founder ky thuat cung lam startup giao duc": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "tim co-founder ky thuat cung lam startup giao duc",
+  "kw": [
+   "co_founder",
+   "ky_thuat",
+   "startup",
+   "giao_duc",
+   "cto"
+  ],
+  "kwOpp": [
+   "giao_duc",
+   "edtech",
+   "startup",
+   "ky_thuat",
+   "lap_trinh",
+   "phat_trien_san_pham",
+   "cong_nghe"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "tim dong doi cung chay bo sang som o ha noi": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": {
+    "code": "VN-HN",
+    "required": true
+   },
+   "time": {
+    "days": [],
+    "parts": [
+     "morning"
+    ]
+   }
+  },
+  "publicText": "tim dong doi cung chay bo sang som o ha noi",
+  "kw": [
+   "chay_bo",
+   "the_thao",
+   "sang_som",
+   "dong_doi"
+  ],
+  "kwOpp": [
+   "chay_bo",
+   "the_duc",
+   "suc_khoe",
+   "ran_luyen",
+   "chay_bo_buoi_sang",
+   "the_thao_duong_pho"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "tim nguoi cung luyen thi IELTS online": {
+  "role": "resonance",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "tim nguoi cung luyen thi IELTS online",
+  "kw": [
+   "ielts",
+   "luyen_thi",
+   "online",
+   "tieng_anh"
+  ],
+  "kwOpp": [
+   "hoc_ielts",
+   "on_thi",
+   "study_group",
+   "nguoi_hoc",
+   "tu_hoc",
+   "ielts_preparation"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "tim thue phong tro sai gon toi da 4 trieu mot thang": {
+  "role": "need",
+  "constraints": {
+   "price": {
+    "min": null,
+    "max": 4000000
+   },
+   "geo": {
+    "code": "VN-HCM",
+    "required": true
+   },
+   "time": null
+  },
+  "publicText": "tim thue phong tro sai gon, mot thang",
+  "kw": [
+   "phong_tro",
+   "sai_gon",
+   "thue_phong"
+  ],
+  "kwOpp": [
+   "can_thue",
+   "phong_tro_re",
+   "can_phong",
+   "nha_tro",
+   "thue_nha",
+   "sai_gon"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Đổi guitar acoustic lấy đàn organ": {
+  "role": "exchange",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Đổi guitar acoustic lấy đàn organ",
+  "kw": [
+   "guitar",
+   "acoustic",
+   "dan_guitar"
+  ],
+  "kwOpp": [
+   "organ",
+   "keyboard",
+   "nhac_cu",
+   "hoc_nhac",
+   "am_nhac"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Đổi máy PS5 lấy Xbox Series X": {
+  "role": "exchange",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Đổi máy PS5 lấy Xbox Series X",
+  "kw": [
+   "ps5",
+   "playstation",
+   "sony",
+   "may_game"
+  ],
+  "kwOpp": [
+   "xbox",
+   "series_x",
+   "microsoft",
+   "may_game",
+   "do_choi",
+   "game_console"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Đổi máy ảnh Fujifilm lấy ống kính Sony": {
+  "role": "exchange",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Đổi máy ảnh Fujifilm lấy ống kính Sony",
+  "kw": [
+   "fujifilm",
+   "may_anh",
+   "ong_kinh"
+  ],
+  "kwOpp": [
+   "sony",
+   "lens",
+   "chup_anh",
+   "quay_phim",
+   "thiet_bi_anh"
+  ],
+  "kwExclude": [],
+  "statements": []
+ },
+ "Đổi ống kính Sony lấy laptop gaming": {
+  "role": "exchange",
+  "constraints": {
+   "price": null,
+   "geo": null,
+   "time": null
+  },
+  "publicText": "Đổi ống kính Sony lấy laptop gaming",
+  "kw": [
+   "sony",
+   "ong_kinh",
+   "lens",
+   "may_anh"
+  ],
+  "kwOpp": [
+   "laptop",
+   "gaming",
+   "choi_game",
+   "do_hoa",
+   "may_tinh",
+   "cong_nghe"
+  ],
+  "kwExclude": [],
+  "statements": []
+ }
+}

@@ -2,3 +2,8 @@
 version: 1
 discovery:
   include: ["**/*.md"]
+bindings:
+  package-tests:
+    cmd: ["node", "--conditions=source", "--test", "packages/*/test/*.test.ts"]
+    cwd: "target"
+    timeout: "120s"

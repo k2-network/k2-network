@@ -1,0 +1,42 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "rootDir": "src",
+    "outDir": "dist"
+  },
+  "include": [
+    "src"
+  ],
+  "references": [
+    {
+      "path": "../protocol"
+    },
+    {
+      "path": "../core"
+    },
+    {
+      "path": "../loader"
+    },
+    {
+      "path": "../plugin-gates"
+    },
+    {
+      "path": "../plugin-encoder-rules"
+    },
+    {
+      "path": "../plugin-enricher"
+    },
+    {
+      "path": "../plugin-bm25"
+    },
+    {
+      "path": "../plugin-embedding"
+    },
+    {
+      "path": "../plugin-systemone"
+    },
+    {
+      "path": "../plugin-workers-ai"
+    }
+  ]
+}

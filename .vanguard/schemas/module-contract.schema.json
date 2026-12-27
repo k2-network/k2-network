@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Module contract",
+  "description": "Contract of one or more TypeScript packages. Every interface, invariant and side effect cites the file and symbol that implements it.",
+  "type": "object",
+  "x-vanguard": {
+    "format": "markdown",
+    "required_sections": ["Interface", "Invariants", "Side effects", "Verification"],
+    "citation_sections": ["Interface", "Invariants", "Side effects"],
+    "citation_pattern": "\\[packages/[A-Za-z0-9_./-]+\\.ts:[A-Za-z0-9_.]+(, ?packages/[A-Za-z0-9_./-]+\\.ts:[A-Za-z0-9_.]+)*\\]",
+    "max_depth": 3
+  }
+}

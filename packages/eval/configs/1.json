@@ -1,0 +1,13 @@
+{
+ "plugins": {
+  "gates": {
+   "packetsPerMinute": 100000
+  },
+  "bm25": {
+   "calibration": {
+    "slope": 0.3113,
+    "intercept": -2.085
+   }
+  }
+ }
+}
